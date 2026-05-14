@@ -1,3 +1,12 @@
 {
+  "AKUILA123_CARD_AKUILA_STRIKE.title": "打击",
+  "AKUILA123_CARD_AKUILA_STRIKE.description": "造成 {Damage:diff()} 点伤害。",
+
+  "AKUILA123_CARD_AKUILA_DEFEND.title": "防御",
+  "AKUILA123_CARD_AKUILA_DEFEND.description": "获得 {Block:diff()} 点格挡。" ,
   
+  "AKUILA123_CARD_ILLUSORY_MIRROR.title": "苍妄幻境",
+  "AKUILA123_CARD_ILLUSORY_MIRROR.description": "[gold]吟唱{ChantCount:diff()}[/gold]:\n对随机一名敌人造成{ChantDamage:diff()}点伤害。"
+
+
 }

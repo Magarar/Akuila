@@ -1,0 +1,13 @@
+---
+description: 
+alwaysApply: true
+enabled: true
+updatedAt: 2026-05-13T15:57:12.264Z
+provider: 
+---
+
+# 禁止构建规则
+
+**绝对禁止**在本项目（`d:\杀戮尖塔2Mod\Akuila123\`）上执行任何 `dotnet build`、`dotnet run` 或任何构建/编译相关的命令。
+
+任何时候都不得调用构建命令，无论出于何种目的（包括但不限于：检查编译错误、验证代码、测试构建等）。

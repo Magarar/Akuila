@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://m17wyc2uxklc"]
+
+[ext_resource type="Texture2D" uid="uid://bd5s28vy83goj" path="res://Res/character.png" id="1_bri0y"]
+
+[node name="AkuilaIcon" type="TextureRect"]
+offset_right = 48.0
+offset_bottom = 48.0
+texture = ExtResource("1_bri0y")
+expand_mode = 1

@@ -159,4 +159,16 @@ public static class PowerTracker
         var takeCount = Math.Min(count, shuffled.Count);
         return shuffled.Take(takeCount).Select(c => (CardModel)c.MutableClone()).ToList();
     }
+    
+    /// <summary>
+    /// 从已打出的能力牌中随机返回一张，若没有则返回 null。
+    /// </summary>
+    public static CardModel? GetRandomPower()
+    {
+        if (_playedPowerCards.Count == 0)
+            return null;
+
+        return Rng.Chaotic.NextItem(_playedPowerCards);
+    }
+    
 }

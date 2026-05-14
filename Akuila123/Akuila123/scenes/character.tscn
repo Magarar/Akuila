@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3 uid="uid://norygo8uk2bf"]
+
+[ext_resource type="Texture2D" uid="uid://bd5s28vy83goj" path="res://Res/character.png" id="1_j766x"]
+
+[node name="TestCharacter" type="Node2D"]
+
+[node name="Visuals" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(21.500006, -99)
+scale = Vector2(0.064685315, 0.08189655)
+texture = ExtResource("1_j766x")
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -70.0
+offset_top = -173.0
+offset_right = 112.0
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(24, -195)
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(23, -66)
+
+[node name="TalkPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(94, -147)

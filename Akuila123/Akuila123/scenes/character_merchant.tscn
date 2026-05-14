@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://b7cp8hrdtvart"]
+
+[ext_resource type="Texture2D" uid="uid://bd5s28vy83goj" path="res://Res/character.png" id="1_jq0u3"]
+
+[node name="IroncladMerchant" type="Node2D"]
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(6.9999995, -161)
+scale = Vector2(0.1, 0.13275862)
+texture = ExtResource("1_jq0u3")

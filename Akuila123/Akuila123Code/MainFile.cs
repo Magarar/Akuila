@@ -1,6 +1,7 @@
 using System.Reflection;
 using Godot;
 using HarmonyLib;
+using Akuila123.Akuila123Code.Characters;
 using Akuila123.Akuila123Code.Extensions;
 using MegaCrit.Sts2.Core.Modding;
 using STS2RitsuLib;
@@ -20,7 +21,7 @@ public partial class MainFile : Node
     {
         var assembly = Assembly.GetExecutingAssembly();
         RitsuLibFramework.EnsureGodotScriptsRegistered(assembly, Logger);
-        // 自动注册内容
+        // 自动注册内容（通过 [RegisterCharacter] 等属性发现）
         ModTypeDiscoveryHub.RegisterModAssembly(ModId, assembly);
 
         // 初始化能力牌追踪系统

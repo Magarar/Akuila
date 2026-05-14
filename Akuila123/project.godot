@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Akuila123"
+run/main_scene="uid://dgnnt3rl4a7yc"
 config/features=PackedStringArray("4.5", "C#", "Mobile")
 config/icon="res://Akuila123/mod_image.png"
 
