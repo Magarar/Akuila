@@ -13,7 +13,102 @@
 
   "AKUILA123_CARD_MILITARY_STRATEGY.title": "Military Strategy",
   "AKUILA123_CARD_MILITARY_STRATEGY.description": "Choose [blue]3[/blue] [gold]Power[/gold] cards played this combat. Add copies of each to your [gold]Hand[/gold].",
+  "AKUILA123_CARD_MILITARY_STRATEGY.selectionScreenPrompt": "Choose Power cards played this combat to copy.",
 
   "AKUILA123_CARD_SILVER_HEART.title": "Silver Heart",
-  "AKUILA123_CARD_SILVER_HEART.description": "Deal {Damage:diff()} damage.\nIncrease a random [gold]Buff[/gold]'s count by {BuffIncrement}."
+  "AKUILA123_CARD_SILVER_HEART.description": "Deal {Damage:diff()} damage.\nIncrease a random [gold]Buff[/gold]'s count by {BuffIncrement}.",
+
+  "AKUILA123_CARD_BREAKING_WAVES.title": "Breaking Waves",
+  "AKUILA123_CARD_BREAKING_WAVES.description": "Gain {Block:diff()} Block.\nTrigger a random [gold]Chant[/gold] {ChantTriggerCount} time(s).",
+
+  "AKUILA123_CARD_STAR_EDICT.title": "Star Edict",
+  "AKUILA123_CARD_STAR_EDICT.description": "[gold]Exhaust[/gold].\nIncrease all [gold]Chant[/gold] counts by {ChantIncrement}.",
+
+  "AKUILA123_CARD_DEEP_SIN.title": "Deep Sin",
+  "AKUILA123_CARD_DEEP_SIN.description": "[gold]Chant {ChantCount:diff()}[/gold]:\nDeal {ChantDamage:diff()} damage to ALL enemies.",
+
+  "AKUILA123_CARD_RASHOMON_GATE.title": "Rashomon Gate",
+  "AKUILA123_CARD_RASHOMON_GATE.description": "Gain {Strength} [gold]Strength[/gold].\nGain {Dexterity} [gold]Dexterity[/gold].",
+
+  "AKUILA123_CARD_SERECT.title": "Serect",
+  "AKUILA123_CARD_SERECT.description": "Deal {Damage:diff()} damage.\n[gold]Crystallize[/gold] [blue]0[/blue]: [gold]Curtain Call[/gold] — Deal {Damage:diff()} damage to a random enemy.",
+
+  "AKUILA123_CARD_MISS.title": "Miss",
+  "AKUILA123_CARD_MISS.description": "Draw {Cards:diff()} cards.\nRemove the leftmost [gold]Buff[/gold].",
+
+  "AKUILA123_CARD_GREAT_THING.title": "Great Thing",
+  "AKUILA123_CARD_GREAT_THING.description": "[gold]Exhaust[/gold].\nGain {EnergyGain} [gold]Energy[/gold].\nRemove the leftmost [gold]Buff[/gold].",
+
+  "AKUILA123_CARD_FALLING_LOVE.title": "Falling Love",
+  "AKUILA123_CARD_FALLING_LOVE.description": "Gain {Block:diff()} Block.\n[gold]Crystallize[/gold] [blue]1[/blue]: [gold]Chant {ChantCount:diff()}[/gold] — Gain {ChantBlock} Block each turn.",
+
+  "AKUILA123_CARD_SWEARING.title": "SWEARING",
+  "AKUILA123_CARD_SWEARING.description": "Gain {Block:diff()} Block.\n[gold]Crystallize[/gold] [blue]0[/blue]: [gold]Curtain Call[/gold] — Gain {CurtainBlock} Block.",
+
+  "AKUILA123_CARD_DOMAIN_COLLAPSE.title": "Domain Collapse",
+  "AKUILA123_CARD_DOMAIN_COLLAPSE.description": "Deal {Damage:diff()} damage.\nRemove the leftmost [gold]Buff[/gold].",
+
+  "AKUILA123_CARD_BRILLIANT.title": "Brilliant",
+  "AKUILA123_CARD_BRILLIANT.description": "[gold]Exhaust[/gold].\nGain {Block:diff()} Block.\nChoose a [gold]Power[/gold] card played this combat. Add a copy to your [gold]Hand[/gold].",
+  "AKUILA123_CARD_BRILLIANT.selectionScreenPrompt": "Choose a Power card played this combat to copy.",
+
+  "AKUILA123_CARD_OCEAN_CRYSTAL.title": "Ocean Crystal",
+  "AKUILA123_CARD_OCEAN_CRYSTAL.description": "Exhaust a card.\nChoose a [gold]Power[/gold] card played this combat. Add a copy to your [gold]Hand[/gold].\n[gold]Accelerate[/gold] [blue]0[/blue]: Exhaust a card.",
+  "AKUILA123_CARD_OCEAN_CRYSTAL.selectionScreenPrompt": "Choose a Power card played this combat to copy.",
+  "AKUILA123_CARD_OCEAN_CRYSTAL.exhaustSelectionPrompt": "Choose a card to Exhaust.",
+
+  "AKUILA123_CARD_STRANGE_KILLER.title": "Strange Killer",
+  "AKUILA123_CARD_STRANGE_KILLER.description": "Deal {Damage:diff()} damage to ALL enemies.\n[gold]Crystallize[/gold] [blue]0[/blue]: [gold]Chant {ChantCount:diff()}[/gold] — Deal {ChantDamage} damage to ALL enemies each turn.",
+
+  "AKUILA123_CARD_SERAPH.title": "Seraph",
+  "AKUILA123_CARD_SERAPH.description": "Deal {Damage:diff()} damage.\n[gold]Crystallize[/gold] [blue]1[/blue]: [gold]Chant {ChantCount:diff()}[/gold] — [gold]Curtain Call[/gold]: Add a free Seraph to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_SERAPH_TOKEN.title": "Seraph",
+  "AKUILA123_CARD_SERAPH_TOKEN.description": "Deal {Damage:diff()} damage.",
+
+  "AKUILA123_CARD_SUMMER_NIGHT.title": "Summer Night",
+  "AKUILA123_CARD_SUMMER_NIGHT.description": "Gain {Block:diff()} Block.\n[gold]Crystallize[/gold] [blue]1[/blue]: [gold]Chant {ChantCount:diff()}[/gold] — [gold]Curtain Call[/gold]: Add a free Summer Night to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_SUMMER_NIGHT_TOKEN.title": "Summer Night",
+  "AKUILA123_CARD_SUMMER_NIGHT_TOKEN.description": "Gain {Block:diff()} Block.",
+
+  "AKUILA123_CARD_CRY_BITTERLY.title": "Cry Bitterly",
+  "AKUILA123_CARD_CRY_BITTERLY.description": "Deal {Damage:diff()} damage.\nIf a [gold]Power[/gold] card was played this combat, hit 2 times.",
+
+  "AKUILA123_CARD_FAMINE.title": "Famine",
+  "AKUILA123_CARD_FAMINE.description": "[gold]Exhaust[/gold].\nApply {Weak} [gold]Weak[/gold].",
+
+  "AKUILA123_CARD_DIMENSION_LINK.title": "Dimension Link",
+  "AKUILA123_CARD_DIMENSION_LINK.description": "Deal {Damage:diff()} damage.\n[gold]Chant 1[/gold]: Add a Dimension Link to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_BLUES.title": "Blues",
+  "AKUILA123_CARD_BLUES.description": "[gold]Exhaust[/gold].\nTrigger all [gold]Chant[/gold] abilities once.",
+
+  "AKUILA123_CARD_FIREWORKS.title": "Fireworks",
+  "AKUILA123_CARD_FIREWORKS.description": "Remove a random [gold]Curtain Call[/gold] ability.\nUpgrade: Remove all [gold]Curtain Call[/gold] abilities.",
+
+  "AKUILA123_CARD_RING.title": "Ring",
+  "AKUILA123_CARD_RING.description": "[gold]Chant 1[/gold]:\nDeal {ChantDamage:diff()} damage to ALL enemies.",
+
+  "AKUILA123_CARD_CUTTING_GOD.title": "Cutting God",
+  "AKUILA123_CARD_CUTTING_GOD.description": "At the start of your turn, add a [gold]Ring[/gold] to your [gold]Hand[/gold].\n{IfUpgraded:show:[gold]Innate[/gold].|}",
+
+  "AKUILA123_CARD_FIRST_AID.title": "First Aid",
+  "AKUILA123_CARD_FIRST_AID.description": "Choose a card. [gold]Transform[/gold] it into [gold]Fuel[/gold].",
+  "AKUILA123_CARD_FIRST_AID.transformSelectionPrompt": "Choose a card to Transform into Fuel.",
+
+  "AKUILA123_CARD_PENDANT.title": "Pendant",
+  "AKUILA123_CARD_PENDANT.description": "Play the last card from your [gold]Discard Pile[/gold].\n[gold]Exhaust[/gold] it.",
+
+  "AKUILA123_CARD_ICEBOX.title": "Icebox",
+  "AKUILA123_CARD_ICEBOX.description": "[gold]Chant {ChantCount:diff()}[/gold] — [gold]Curtain Call[/gold]: Gain {Energy:energyIcons()}.",
+
+  "AKUILA123_CARD_SINGING.title": "Singing",
+  "AKUILA123_CARD_SINGING.description": "At the start of your turn, draw {DrawCount:diff()} additional cards.\n[gold]Accelerate[/gold] [blue]1[/blue]: Draw {AccelDraw:diff()} cards.",
+
+  "AKUILA123_CARD_BRUSH.title": "Brush",
+  "AKUILA123_CARD_BRUSH.description": "[gold]Exhaust[/gold].\nPlay all [gold]Power[/gold] cards played this combat.",
+
+  "AKUILA123_CARD_RH.title": "RH",
+  "AKUILA123_CARD_RH.description": "At the start of your turn, lose [red]3 HP[/red].\nGain {Energy} [gold]Energy[/gold]."
 }

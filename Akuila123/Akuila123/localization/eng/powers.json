@@ -1,5 +1,57 @@
 {
   "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.title": "Illusory Mirror",
   "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.description": "[gold]Chant {Amount}[/gold]:\nDeal 10 damage to a random enemy.",
-  "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deals [blue]{Damage}[/blue] damage to a random enemy."
+  "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deals [blue]{Damage}[/blue] damage to a random enemy.",
+
+  "AKUILA123_POWER_DEEP_SIN_POWER.title": "Deep Sin",
+  "AKUILA123_POWER_DEEP_SIN_POWER.description": "[gold]Chant {Amount}[/gold]:\nDeal 17 damage to ALL enemies.",
+  "AKUILA123_POWER_DEEP_SIN_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deals [blue]{Damage}[/blue] damage to ALL enemies.",
+
+  "AKUILA123_POWER_SERECT_CURTAIN_POWER.title": "Serect",
+  "AKUILA123_POWER_SERECT_CURTAIN_POWER.description": "[gold]Curtain Call[/gold]:\nDeal 21 damage to a random enemy.",
+  "AKUILA123_POWER_SERECT_CURTAIN_POWER.smartDescription": "[gold]Curtain Call[/gold]. Deals [blue]21[/blue] damage to a random enemy.",
+
+  "AKUILA123_POWER_FALLING_LOVE_CHANT_POWER.title": "Falling Love",
+  "AKUILA123_POWER_FALLING_LOVE_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]:\nGain 6 Block.",
+  "AKUILA123_POWER_FALLING_LOVE_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Gain [blue]6[/blue] Block.",
+
+  "AKUILA123_POWER_XIANG_SHI_CURTAIN_POWER.title": "Xiang Shi",
+  "AKUILA123_POWER_XIANG_SHI_CURTAIN_POWER.description": "[gold]Curtain Call[/gold]:\nGain 16 Block.",
+  "AKUILA123_POWER_XIANG_SHI_CURTAIN_POWER.smartDescription": "[gold]Curtain Call[/gold]. Gain [blue]16[/blue] Block.",
+
+  "AKUILA123_POWER_STRANGE_KILLER_CHANT_POWER.title": "Strange Killer",
+  "AKUILA123_POWER_STRANGE_KILLER_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]:\nDeal 4 damage to ALL enemies.",
+  "AKUILA123_POWER_STRANGE_KILLER_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deals [blue]4[/blue] damage to ALL enemies.",
+
+  "AKUILA123_POWER_SERAPH_CHANT_POWER.title": "Seraph",
+  "AKUILA123_POWER_SERAPH_CHANT_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nAdd a free Seraph to your Hand.",
+  "AKUILA123_POWER_SERAPH_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Add a free Seraph to your Hand.",
+
+  "AKUILA123_POWER_SUMMER_NIGHT_CHANT_POWER.title": "Summer Night",
+  "AKUILA123_POWER_SUMMER_NIGHT_CHANT_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nAdd a free Summer Night to your Hand.",
+  "AKUILA123_POWER_SUMMER_NIGHT_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Add a free Summer Night to your Hand.",
+
+  "AKUILA123_POWER_DIMENSION_LINK_CHANT_POWER.title": "Dimension Link",
+  "AKUILA123_POWER_DIMENSION_LINK_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]:\nAdd a Dimension Link to your Hand.",
+  "AKUILA123_POWER_DIMENSION_LINK_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Add a Dimension Link to your Hand.",
+
+  "AKUILA123_POWER_RING_POWER.title": "Ring",
+  "AKUILA123_POWER_RING_POWER.description": "[gold]Chant {Amount}[/gold]:\nDeal 10 damage to ALL enemies.",
+  "AKUILA123_POWER_RING_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deals [blue]10[/blue] damage to ALL enemies.",
+
+  "AKUILA123_POWER_CUTTING_GOD_POWER.title": "Cutting God",
+  "AKUILA123_POWER_CUTTING_GOD_POWER.description": "At the start of your turn, add a Ring to your Hand.",
+  "AKUILA123_POWER_CUTTING_GOD_POWER.smartDescription": "At the start of your turn, add a Ring to your Hand.",
+
+  "AKUILA123_POWER_ICEBOX_POWER.title": "Icebox",
+  "AKUILA123_POWER_ICEBOX_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]: Gain {Energy:energyIcons()}.",
+  "AKUILA123_POWER_ICEBOX_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Gain {Energy:energyIcons()}.",
+
+  "AKUILA123_POWER_SINGING_POWER.title": "Singing",
+  "AKUILA123_POWER_SINGING_POWER.description": "At the start of your turn, draw {DrawCount} additional cards.",
+  "AKUILA123_POWER_SINGING_POWER.smartDescription": "At the start of your turn, draw {DrawCount} additional cards.",
+
+  "AKUILA123_POWER_RH_POWER.title": "RH",
+  "AKUILA123_POWER_RH_POWER.description": "At the start of your turn, lose [red]3 HP[/red]. Gain {Energy} [gold]Energy[/gold].",
+  "AKUILA123_POWER_RH_POWER.smartDescription": "At the start of your turn, lose [red]3 HP[/red]. Gain {Energy} [gold]Energy[/gold]."
 }

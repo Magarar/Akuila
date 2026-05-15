@@ -43,7 +43,7 @@ public class IllusoryMirror : ModCardTemplate
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DynamicVar("ChantCount", 2m),
-        new DynamicVar("ChantDamage", 10m),
+        new DynamicVar("ChantDamage", 8m),
     ];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)

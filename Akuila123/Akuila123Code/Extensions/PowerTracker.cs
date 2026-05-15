@@ -20,10 +20,12 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Random;
+using PersonalMod.Debu999PersonalModCode.Extensions;
 using STS2RitsuLib;
 
 namespace Akuila123.Akuila123Code.Extensions;
@@ -40,21 +42,22 @@ public static class PowerTracker
 
     // 记录所有已打出能力牌的 CardModel 引用（可直接调用 MutableClone）
     private static readonly List<CardModel> _playedPowerCards = [];
+    
+    //本回合
+    private static readonly List<CardModel> _playedPowerCardsThisTurn = [];
 
     private static bool _initialized;
-
-    /// <summary>
-    /// 本场已打出的能力牌类名列表（按打出顺序）。
-    /// 可用于反射、Type 查找等场景。
-    /// </summary>
-    public static IReadOnlyList<string> PlayedPowerTypeNames => _playedPowerTypeNames.AsReadOnly();
-
+    
     /// <summary>
     /// 本场已打出的能力牌 CardModel 引用列表（按打出顺序）。
     /// 注意：卡牌打出后会进入弃牌堆，引用仍然有效但状态可能变化。
     /// 可直接调用 .MutableClone() 创建副本。
     /// </summary>
     public static IReadOnlyList<CardModel> PlayedPowerCards => _playedPowerCards.AsReadOnly();
+    
+    
+    // 本回合
+    public static IReadOnlyList<CardModel> PlayedPowerCardsThisTurn => _playedPowerCardsThisTurn.AsReadOnly();
 
     /// <summary>
     /// 初始化 PowerTracker，订阅生命周期事件。
@@ -71,22 +74,42 @@ public static class PowerTracker
         {
             _playedPowerTypeNames.Clear();
             _playedPowerCards.Clear();
+            _playedPowerCardsThisTurn.Clear();
+        });
+        
+        RitsuLibFramework.SubscribeLifecycle<SideTurnStartedEvent>(evt =>
+        {
+            if(evt.Side == CombatSide.Player)
+                _playedPowerCardsThisTurn.Clear();
         });
 
         // 出牌后检查是否为能力牌
-        RitsuLibFramework.SubscribeLifecycle<CardPlayedEvent>(evt =>
+        RitsuLibFramework.SubscribeLifecycle<CardPlayingEvent>(evt =>
         {
             var cardPlay = evt.CardPlay;
             if (cardPlay?.Card == null)
                 return;
 
+            MainFile.Logger.Warn($"try {cardPlay.Card.GetType().Name}");
             // 只记录能力牌
-            if (cardPlay.Card.Type != CardType.Power)
-                return;
-
-            var card = cardPlay.Card;
-            _playedPowerTypeNames.Add(card.GetType().Name);
-            _playedPowerCards.Add(card);
+            bool canAdd;
+            if(cardPlay.Card.Type == CardType.Power)
+                canAdd = true;
+            else if (cardPlay.Card is ICrystallizeCard { IsCrystallizeMode: true })
+            {
+                canAdd = true;
+            }
+            else
+                canAdd = false;
+            
+            if (canAdd)
+            {
+                MainFile.Logger.Warn($"{cardPlay.Card.GetType().Name}");
+                var card = cardPlay.Card;
+                _playedPowerTypeNames.Add(card.GetType().Name);
+                _playedPowerCards.Add(card);
+                _playedPowerCardsThisTurn.Add(card);
+            }
         });
     }
 

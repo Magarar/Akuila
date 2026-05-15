@@ -9,11 +9,106 @@
   "AKUILA123_CARD_ILLUSORY_MIRROR.description": "[gold]吟唱{ChantCount:diff()}[/gold]:\n对随机一名敌人造成{ChantDamage:diff()}点伤害。",
 
   "AKUILA123_CARD_LONG_TERM.title": "长考时间",
-  "AKUILA123_CARD_LONG_TERM.description": "随机选取 1 张打出过的能力牌，获得 [blue]2[/blue] 张复制",
+  "AKUILA123_CARD_LONG_TERM.description": "随机选取 1 张打出过的能力牌，获得 [blue]2[/blue] 张复制。",
 
   "AKUILA123_CARD_MILITARY_STRATEGY.title": "魔人军略",
-  "AKUILA123_CARD_MILITARY_STRATEGY.description": "选择 [blue]3[/blue] 张本场战斗中打出过的[gold]能力牌[/gold]，将其复制加入[gold]手牌[/gold]。",
+  "AKUILA123_CARD_MILITARY_STRATEGY.description": "选择 [blue]{BuffIncrement}[/blue] 张本场战斗中打出过的[gold]能力牌[/gold]，将其复制加入[gold]手牌[/gold]。",
+  "AKUILA123_CARD_MILITARY_STRATEGY.selectionScreenPrompt": "选择本场战斗中打出过的能力牌来复制。",
 
   "AKUILA123_CARD_SILVER_HEART.title": "银心皇权",
-  "AKUILA123_CARD_SILVER_HEART.description": "造成{Damage:diff()}点伤害。\n随机增加一个[gold]能力[/gold]计数{BuffIncrement}。"
+  "AKUILA123_CARD_SILVER_HEART.description": "造成{Damage:diff()}点伤害。\n随机增加一个[gold]能力[/gold]计数[blue]{BuffIncrement}[/blue]。",
+
+  "AKUILA123_CARD_BREAKING_WAVES.title": "破浪守护者",
+  "AKUILA123_CARD_BREAKING_WAVES.description": "获得{Block:diff()}点格挡。\n随机发动[blue]{BuffIncrement}[/blue]次[gold]吟唱[/gold]。",
+
+  "AKUILA123_CARD_STAR_EDICT.title": "星符敕令",
+  "AKUILA123_CARD_STAR_EDICT.description": "使自己的所有[gold]吟唱[/gold]+[blue]{BuffIncrement}[/blue]。",
+
+  "AKUILA123_CARD_DEEP_SIN.title": "深罪之槛",
+  "AKUILA123_CARD_DEEP_SIN.description": "[gold]吟唱{ChantCount:diff()}[/gold]:\n对所有敌人造成{ChantDamage:diff()}点伤害。",
+
+  "AKUILA123_CARD_RASHOMON_GATE.title": "罗生门",
+  "AKUILA123_CARD_RASHOMON_GATE.description": "获得{Strength}点[gold]力量[/gold]。\n获得{Dexterity}点[gold]敏捷[/gold]。",
+
+  "AKUILA123_CARD_SERECT.title": "瓦雷弗尔的秘密",
+  "AKUILA123_CARD_SERECT.description": "造成{Damage:diff()}点伤害。\n[gold]结晶[/gold][blue]0[/blue]：[gold]谢幕曲[/gold] — 对随机一名敌人造成{Damage:diff()}点伤害。",
+
+  "AKUILA123_CARD_MISS.title": "穿越风雪的思念",
+  "AKUILA123_CARD_MISS.description": "抽{Cards:diff()}张牌。\n移除左数第一个[gold]能力[/gold]。",
+
+  "AKUILA123_CARD_GREAT_THING.title": "停滞伟大之物",
+  "AKUILA123_CARD_GREAT_THING.description": "获得{Energy:energyIcons()}。\n移除左数第一个[gold]能力[/gold]。",
+
+  "AKUILA123_CARD_FALLING_LOVE.title": "倾恋定誓",
+  "AKUILA123_CARD_FALLING_LOVE.description": "获得{Block:diff()}点格挡。\n[gold]结晶[/gold][blue]1[/blue]：[gold]吟唱{ChantCount:diff()}[/gold] — 每回合获得{ChantBlock}点格挡。",
+
+  "AKUILA123_CARD_SWEARING.title": "相誓无违",
+  "AKUILA123_CARD_SWEARING.description": "获得{Block:diff()}点格挡。\n[gold]结晶[/gold][blue]0[/blue]：[gold]谢幕曲[/gold] — 获得{CurtainBlock}点格挡。",
+
+  "AKUILA123_CARD_DOMAIN_COLLAPSE.title": "领域崩坏",
+  "AKUILA123_CARD_DOMAIN_COLLAPSE.description": "造成{Damage:diff()}点伤害。\n移除左数第一个[gold]能力[/gold]。",
+
+  "AKUILA123_CARD_BRILLIANT.title": "天灯星璀",
+  "AKUILA123_CARD_BRILLIANT.description": "获得{Block:diff()}点格挡。\n选择一张本场战斗中打出过的[gold]能力牌[/gold]，将其复制加入[gold]手牌[/gold]。",
+  "AKUILA123_CARD_BRILLIANT.selectionScreenPrompt": "选择本场战斗中打出过的能力牌来复制。",
+
+  "AKUILA123_CARD_OCEAN_CRYSTAL.title": "希露的海洋水晶",
+  "AKUILA123_CARD_OCEAN_CRYSTAL.description": "[gold]消耗[/gold]1张牌。\n选择一张本场战斗中打出过的[gold]能力牌[/gold]，将其复制加入[gold]手牌[/gold]。\n[gold]激奏[/gold][blue]0[/blue]：[gold]消耗[/gold]1张牌。",
+  "AKUILA123_CARD_OCEAN_CRYSTAL.selectionScreenPrompt": "选择本场战斗中打出过的能力牌来复制。",
+  "AKUILA123_CARD_OCEAN_CRYSTAL.exhaustSelectionPrompt": "选择一张要消耗的牌。",
+
+  "AKUILA123_CARD_STRANGE_KILLER.title": "怪异杀手",
+  "AKUILA123_CARD_STRANGE_KILLER.description": "对所有敌人造成{Damage:diff()}点伤害。\n[gold]结晶[/gold][blue]0[/blue]：[gold]吟唱{ChantCount:diff()}[/gold] — 每回合对所有敌人造成{ChantDamage}点伤害。",
+
+  "AKUILA123_CARD_SERAPH.title": "炽天使",
+  "AKUILA123_CARD_SERAPH.description": "造成{Damage:diff()}点伤害。\n[gold]结晶[/gold][blue]1[/blue]：[gold]吟唱{ChantCount:diff()}[/gold] — [gold]谢幕曲[/gold]：将一张0费{IfUpgraded:show:[gold]升级过的[/gold]}炽天使加入[gold]手牌[/gold]。",
+
+  "AKUILA123_CARD_SERAPH_TOKEN.title": "炽天使",
+  "AKUILA123_CARD_SERAPH_TOKEN.description": "造成{Damage:diff()}点伤害。",
+
+  "AKUILA123_CARD_SUMMER_NIGHT.title": "真夏夜夜",
+  "AKUILA123_CARD_SUMMER_NIGHT.description": "获得{Block:diff()}点格挡。\n[gold]结晶[/gold][blue]1[/blue]：[gold]吟唱{ChantCount:diff()}[/gold] — [gold]谢幕曲[/gold]：将一张0费{IfUpgraded:show:[gold]升级过的[/gold]}真夏夜夜加入[gold]手牌[/gold]。",
+
+  "AKUILA123_CARD_SUMMER_NIGHT_TOKEN.title": "真夏夜夜",
+  "AKUILA123_CARD_SUMMER_NIGHT_TOKEN.description": "获得{Block:diff()}点格挡。",
+
+  "AKUILA123_CARD_CRY_BITTERLY.title": "尼弗海姆的恸哭",
+  "AKUILA123_CARD_CRY_BITTERLY.description": "造成{Damage:diff()}点伤害。\n如果本回合中打出过[gold]能力牌[/gold]，则攻击2次。",
+
+  "AKUILA123_CARD_FAMINE.title": "饥荒",
+  "AKUILA123_CARD_FAMINE.description": "给予敌人{Weak}层[gold]虚弱[/gold]。",
+
+  "AKUILA123_CARD_DIMENSION_LINK.title": "次元链接",
+  "AKUILA123_CARD_DIMENSION_LINK.description": "造成{Damage:diff()}点伤害。\n[gold]吟唱1[/gold]：将一张{IfUpgraded:show:[gold]升级过的[/gold]}次元链接加入[gold]手牌[/gold]。",
+
+  "AKUILA123_CARD_BLUES.title": "湛碧之女",
+  "AKUILA123_CARD_BLUES.description": "发动所有[gold]吟唱[/gold]能力一次。",
+
+  "AKUILA123_CARD_FIREWORKS.title": "盛大花火",
+  "AKUILA123_CARD_FIREWORKS.description": "随机移除{IfUpgraded:show:所有|一种}[gold]谢幕曲[/gold]能力。。",
+
+  "AKUILA123_CARD_RING.title": "月影指环",
+  "AKUILA123_CARD_RING.description": "[gold]吟唱1[/gold]：\n对所有敌人造成{ChantDamage:diff()}点伤害。",
+
+  "AKUILA123_CARD_CUTTING_GOD.title": "裁神",
+  "AKUILA123_CARD_CUTTING_GOD.description": "回合开始时，将一张[gold]月影指环[/gold]加入[gold]手牌[/gold]。\n",
+
+  "AKUILA123_CARD_FIRST_AID.title": "紧急救治证",
+  "AKUILA123_CARD_FIRST_AID.description": "选择一张牌，将其[gold]变化[/gold]为[gold]燃料{IfUpgraded:show:[gold]+[/gold]}[/gold]。",
+  "AKUILA123_CARD_FIRST_AID.selectionScreenPrompt": "选择一张要变为燃料的牌。",
+
+  "AKUILA123_CARD_PENDANT.title": "宝石吊坠",
+  "AKUILA123_CARD_PENDANT.description": "打出[gold]弃牌堆[/gold]最后一张牌，使其[gold]消耗[/gold]。",
+
+  "AKUILA123_CARD_ICEBOX.title": "冰箱伴侣",
+  "AKUILA123_CARD_ICEBOX.description": "[gold]吟唱{ChantCount:diff()}:[/gold] — [gold]谢幕曲[/gold]：获得{Energy:energyIcons()}。",
+
+  "AKUILA123_CARD_SINGING.title": "放恋于歌",
+  "AKUILA123_CARD_SINGING.description": "回合开始时，额外抽{DrawCount:diff()}张牌。\n[gold]激奏[/gold][blue]1[/blue]：抽{AccelDraw:diff()}张牌。",
+
+  "AKUILA123_CARD_BRUSH.title": "执拗情绪笔刷",
+  "AKUILA123_CARD_BRUSH.description": "打出本回合打出过的[gold]能力牌[/gold]。",
+
+  "AKUILA123_CARD_RH.title": "RH",
+  "AKUILA123_CARD_RH.description": "回合开始时，失去[red]3点生命[/red]，获得{Energy:energyIcons()}点[gold]能量[/gold]。"
 }

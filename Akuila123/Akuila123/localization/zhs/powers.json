@@ -1,5 +1,57 @@
 {
   "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.title": "苍妄幻境",
   "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.description": "[gold]吟唱{Amount}[/gold]:\n对随机一名敌人造成10点伤害。",
-  "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。对机一名敌人造成[blue]{Damage}[/blue]点伤害。"
+  "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。对随机一名敌人造成[blue]{Damage}[/blue]点伤害。",
+
+  "AKUILA123_POWER_DEEP_SIN_POWER.title": "深罪之槛",
+  "AKUILA123_POWER_DEEP_SIN_POWER.description": "[gold]吟唱{Amount}[/gold]:\n对所有敌人造成17点伤害。",
+  "AKUILA123_POWER_DEEP_SIN_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。对所有敌人造成[blue]{Damage}[/blue]点伤害。",
+
+  "AKUILA123_POWER_SERECT_CURTAIN_POWER.title": "瓦雷弗尔的秘密",
+  "AKUILA123_POWER_SERECT_CURTAIN_POWER.description": "[gold]谢幕曲[/gold]：\n对随机一名敌人造成21点伤害。",
+  "AKUILA123_POWER_SERECT_CURTAIN_POWER.smartDescription": "[gold]谢幕曲[/gold]。对随机一名敌人造成[blue]{Damage}[/blue]点伤害。",
+
+  "AKUILA123_POWER_FALLING_LOVE_CHANT_POWER.title": "倾恋定誓",
+  "AKUILA123_POWER_FALLING_LOVE_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：\n获得6点格挡。",
+  "AKUILA123_POWER_FALLING_LOVE_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。获得[blue]6[/blue]点格挡。",
+
+  "AKUILA123_POWER_SWEARING_POWER.title": "相誓无违",
+  "AKUILA123_POWER_SWEARING_POWER.description": "[gold]谢幕曲[/gold]：\n获得16点格挡。",
+  "AKUILA123_POWER_SWEARING_POWER.smartDescription": "[gold]谢幕曲[/gold]。获得[blue]16[/blue]点格挡。",
+
+  "AKUILA123_POWER_STRANGE_KILLER_CHANT_POWER.title": "怪异杀手",
+  "AKUILA123_POWER_STRANGE_KILLER_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：\n对所有敌人造成4点伤害。",
+  "AKUILA123_POWER_STRANGE_KILLER_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。对所有敌人造成[blue]4[/blue]点伤害。",
+
+  "AKUILA123_POWER_SERAPH_CHANT_POWER.title": "炽天使",
+  "AKUILA123_POWER_SERAPH_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n将一张炽天使加入手牌。",
+  "AKUILA123_POWER_SERAPH_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。将一张炽天使加入手牌。",
+
+  "AKUILA123_POWER_SUMMER_NIGHT_CHANT_POWER.title": "真夏夜夜",
+  "AKUILA123_POWER_SUMMER_NIGHT_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n将一张真夏夜夜加入手牌。",
+  "AKUILA123_POWER_SUMMER_NIGHT_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。将一张真夏夜夜加入手牌。",
+
+  "AKUILA123_POWER_DIMENSION_LINK_CHANT_POWER.title": "次元链接",
+  "AKUILA123_POWER_DIMENSION_LINK_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：\n将一张次元链接加入手牌。",
+  "AKUILA123_POWER_DIMENSION_LINK_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。将一张次元链接加入手牌。",
+
+  "AKUILA123_POWER_RING_POWER.title": "月影指环",
+  "AKUILA123_POWER_RING_POWER.description": "[gold]吟唱{Amount}[/gold]：\n对所有敌人造成10点伤害。",
+  "AKUILA123_POWER_RING_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。对所有敌人造成[blue]10[/blue]点伤害。",
+
+  "AKUILA123_POWER_CUTTING_GOD_POWER.title": "裁神",
+  "AKUILA123_POWER_CUTTING_GOD_POWER.description": "回合开始时，将一张月影指环加入手牌。",
+  "AKUILA123_POWER_CUTTING_GOD_POWER.smartDescription": "回合开始时，将一张月影指环加入手牌。",
+
+  "AKUILA123_POWER_ICEBOX_POWER.title": "冰箱伴侣",
+  "AKUILA123_POWER_ICEBOX_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：获得Energy:energyIcons()点能量。",
+  "AKUILA123_POWER_ICEBOX_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。获得Energy:energyIcons()点能量。",
+
+  "AKUILA123_POWER_SINGING_POWER.title": "放恋于歌",
+  "AKUILA123_POWER_SINGING_POWER.description": "回合开始时，额外抽{Amount}张牌。",
+  "AKUILA123_POWER_SINGING_POWER.smartDescription": "回合开始时，额外抽{Amount}张牌。",
+
+  "AKUILA123_POWER_RH_POWER.title": "RH",
+  "AKUILA123_POWER_RH_POWER.description": "回合开始时，失去[red]3点生命[/red]，获得{Energy:energyIcons()}点能量。",
+  "AKUILA123_POWER_RH_POWER.smartDescription": "回合开始时，失去[red]3点生命[/red]，获得{Energy:energyIcons()}点能量。"
 }

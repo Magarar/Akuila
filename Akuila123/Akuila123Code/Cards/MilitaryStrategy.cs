@@ -12,6 +12,7 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
@@ -29,6 +30,11 @@ public class MilitaryStrategy : ModCardTemplate
         : base(2, CardType.Skill, CardRarity.Rare, TargetType.Self)
     {
     }
+    
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+    [
+        new DynamicVar("BuffIncrement", 2m),
+    ];
 
     public override CardAssetProfile AssetProfile => new(
         PortraitPath: $"res://Akuila123/images/card_portraits/{GetType().Name}.png"
@@ -43,7 +49,7 @@ public class MilitaryStrategy : ModCardTemplate
         if (allPlayed.Count == 0)
             return;
 
-        var selectCount = Math.Min(3, allPlayed.Count);
+        var selectCount = Math.Min((int)DynamicVars["BuffIncrement"].BaseValue, allPlayed.Count);
 
         // 弹出选择界面
         var prefs = new CardSelectorPrefs(SelectionScreenPrompt, selectCount);
