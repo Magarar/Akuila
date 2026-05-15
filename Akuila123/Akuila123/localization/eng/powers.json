@@ -1,3 +1,5 @@
 {
-
+  "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.title": "Illusory Mirror",
+  "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.description": "[gold]Chant {Amount}[/gold]:\nDeal 10 damage to a random enemy.",
+  "AKUILA123_POWER_ILLUSORY_MIRROR_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deals [blue]{Damage}[/blue] damage to a random enemy."
 }

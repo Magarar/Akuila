@@ -68,11 +68,6 @@ public class AkuilaCharacter : ModCharacterTemplate<
 
     /// <summary>占位角色回退（资源缺失时使用铁甲战士的）</summary>
     public override string? PlaceholderCharacterId => "ironclad";
-    
-    //初始遗物，或者在遗物类上用RegisterCharacterStarterRelic就不用写这个
-    protected override IEnumerable<Type> StartingRelicTypes => [
-        typeof(BurningBlood)
-    ];
 
     // ==================== 资源配置 ====================
 

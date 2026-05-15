@@ -27,16 +27,18 @@ STS2 的本地化基于 Godot 的 `RichTextLabel` + `SmartFormat` 库，使用 J
 
 ## 2. 本地化文件格式
 
-### 2.1 文件位置
+### 2.1 文件位置（绝对路径）
+
+本地化 JSON 文件位于 Godot 项目根目录下的 `{ModId}/localization/{Language}/{category}.json`。
+
+在 Godot 资源系统中即：`res://{ModId}/localization/{Language}/{category}.json`
+
+> **注意**：`{ModId}` 是 Mod 代码中定义的资源目录（如 `Akuila123`），从 Godot 项目根目录出发，经过该目录再进入 `localization/`。
+
+**文件系统路径示例**（以仓库根目录为起点）：
 
 ```
-{modId}/localization/{Language}/{category}.json
-```
-
-示例：
-
-```
-{{MODID_UPPER}}/{{MODID_UPPER}}/localization/
+{仓库根目录}/{Godot项目目录}/{ModId}/localization/
 ├── eng/                    # 英文（源语言，必须提供）
 │   ├── cards.json          # 卡牌
 │   ├── powers.json         # 能力
@@ -61,6 +63,15 @@ STS2 的本地化基于 Godot 的 `RichTextLabel` + `SmartFormat` 库，使用 J
 └── jpn/                    # 日语
     └── ...
 ```
+
+**当前项目实际路径参考**：
+
+| 项目 | Godot项目根目录 | ModId | 完整路径 |
+|------|----------------|-------|---------|
+| Akuila123 | `Akuila123/Akuila123/` | `Akuila123` | `Akuila123/Akuila123/Akuila123/localization/eng/cards.json` |
+| PersonalMod | `PersonalMod/PersonalMod/` | `Debu999PersonalMod` | `PersonalMod/PersonalMod/Debu999PersonalMod/localization/eng/cards.json` |
+
+> 当需要创建或修改本地化时，先确认 `{Godot项目根目录}/{ModId}/localization/` 下对应的语言目录和 JSON 文件是否存在，**不要在其他位置创建重复的本地化文件**。
 
 ### 2.2 支持的语言代码
 

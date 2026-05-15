@@ -6,7 +6,14 @@
   "AKUILA123_CARD_AKUILA_DEFEND.description": "获得 {Block:diff()} 点格挡。" ,
   
   "AKUILA123_CARD_ILLUSORY_MIRROR.title": "苍妄幻境",
-  "AKUILA123_CARD_ILLUSORY_MIRROR.description": "[gold]吟唱{ChantCount:diff()}[/gold]:\n对随机一名敌人造成{ChantDamage:diff()}点伤害。"
+  "AKUILA123_CARD_ILLUSORY_MIRROR.description": "[gold]吟唱{ChantCount:diff()}[/gold]:\n对随机一名敌人造成{ChantDamage:diff()}点伤害。",
 
+  "AKUILA123_CARD_LONG_TERM.title": "长考时间",
+  "AKUILA123_CARD_LONG_TERM.description": "随机选取 1 张打出过的能力牌，获得 [blue]2[/blue] 张复制",
 
+  "AKUILA123_CARD_MILITARY_STRATEGY.title": "魔人军略",
+  "AKUILA123_CARD_MILITARY_STRATEGY.description": "选择 [blue]3[/blue] 张本场战斗中打出过的[gold]能力牌[/gold]，将其复制加入[gold]手牌[/gold]。",
+
+  "AKUILA123_CARD_SILVER_HEART.title": "银心皇权",
+  "AKUILA123_CARD_SILVER_HEART.description": "造成{Damage:diff()}点伤害。\n随机增加一个[gold]能力[/gold]计数{BuffIncrement}。"
 }

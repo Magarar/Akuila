@@ -36,8 +36,8 @@ public class IllusoryMirrorPower : ChantPower
     public override PowerInstanceType InstanceType => PowerInstanceType.Instanced;
 
     public override PowerAssetProfile AssetProfile => new(
-        IconPath: "res://Akuila123/images/powers/akuila_chant_power.png",
-        BigIconPath: "res://Akuila123/images/powers/akuila_chant_power.png"
+        IconPath: $"res://Akuila123/images/powers/{GetType().Name}.png",
+        BigIconPath: $"res://Akuila123/images/powers/big/{GetType().Name}.png"
     );
 
     /// <summary>

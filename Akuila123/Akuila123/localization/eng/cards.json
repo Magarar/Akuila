@@ -1,2 +1,19 @@
 {
+  "AKUILA123_CARD_AKUILA_STRIKE.title": "Strike",
+  "AKUILA123_CARD_AKUILA_STRIKE.description": "Deal {Damage:diff()} damage.",
+
+  "AKUILA123_CARD_AKUILA_DEFEND.title": "Defend",
+  "AKUILA123_CARD_AKUILA_DEFEND.description": "Gain {Block:diff()} Block.",
+
+  "AKUILA123_CARD_ILLUSORY_MIRROR.title": "Illusory Mirror",
+  "AKUILA123_CARD_ILLUSORY_MIRROR.description": "[gold]Chant {ChantCount:diff()}[/gold]:\nDeal {ChantDamage:diff()} damage to a random enemy.",
+
+  "AKUILA123_CARD_AKUILA_LONG_TERM.title": "Long Term",
+  "AKUILA123_CARD_AKUILA_LONG_TERM.description": "[gold]Exhaust[/gold].\nGain [blue]2[/blue] copies of a random [gold]Power[/gold] card played this combat.",
+
+  "AKUILA123_CARD_MILITARY_STRATEGY.title": "Military Strategy",
+  "AKUILA123_CARD_MILITARY_STRATEGY.description": "Choose [blue]3[/blue] [gold]Power[/gold] cards played this combat. Add copies of each to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_SILVER_HEART.title": "Silver Heart",
+  "AKUILA123_CARD_SILVER_HEART.description": "Deal {Damage:diff()} damage.\nIncrease a random [gold]Buff[/gold]'s count by {BuffIncrement}."
 }

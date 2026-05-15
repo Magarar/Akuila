@@ -92,6 +92,7 @@
         <Content Include="Res\link1-modified.png.import" />
         <Content Include="Res\link1.png" />
         <Content Include="Res\link1.png.import" />
+        <Content Include="Res\设计文档.docx" />
     </ItemGroup>
     <ItemGroup>
         <Folder Include="Akuila123Code\CardKeywords\" />
