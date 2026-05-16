@@ -24,6 +24,9 @@ public partial class MainFile : Node
         // 自动注册内容（通过 [RegisterCharacter] 等属性发现）
         ModTypeDiscoveryHub.RegisterModAssembly(ModId, assembly);
 
+        // 初始化 Harmony 补丁
+        new Harmony(ModId).PatchAll(assembly);
+
         // 初始化能力牌追踪系统
         PowerTracker.Initialize();
     }

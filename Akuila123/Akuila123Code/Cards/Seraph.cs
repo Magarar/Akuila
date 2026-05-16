@@ -6,6 +6,7 @@ using Akuila123.Akuila123Code.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
@@ -33,6 +34,8 @@ public class Seraph : ModCardTemplate, ICrystallizeCard
     public override TargetType TargetType => IsCrystallizeMode ? TargetType.Self : TargetType.AnyEnemy;
 
     protected override IEnumerable<string> RegisteredKeywordIds => [MyKeywords.Crystallize, MyKeywords.Chant, MyKeywords.CurtainCall];
+
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [HoverTipFactory.FromCard<SeraphToken>()];
 
     public Seraph()
         : base(2, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)

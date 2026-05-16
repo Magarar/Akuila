@@ -37,6 +37,7 @@ public class Pendant : ModCardTemplate
 
         // 2. 设为打出后消耗
         targetCard.ExhaustOnNextPlay = true;
+        await CardPileCmd.Add(targetCard, PileType.Play);
 
         // 3. 自动打出
         await CardCmd.AutoPlay(choiceContext, targetCard, null);

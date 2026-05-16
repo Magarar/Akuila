@@ -5,6 +5,7 @@ using Akuila123.Akuila123Code.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
@@ -32,6 +33,8 @@ public class SummerNight : ModCardTemplate, ICrystallizeCard
     public override TargetType TargetType => TargetType.Self;
 
     protected override IEnumerable<string> RegisteredKeywordIds => [MyKeywords.Crystallize, MyKeywords.Chant, MyKeywords.CurtainCall];
+
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [HoverTipFactory.FromCard<SummerNightToken>()];
 
     public SummerNight()
         : base(2, CardType.Skill, CardRarity.Common, TargetType.Self)

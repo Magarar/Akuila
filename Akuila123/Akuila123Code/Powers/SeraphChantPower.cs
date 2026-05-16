@@ -24,7 +24,6 @@ namespace Akuila123.Akuila123Code.Powers;
 [RegisterPower]
 public class SeraphChantPower : ChantPower, IRemovablePower
 {
-    private bool _triggered;
     private bool _upgraded;
 
     public override PowerType Type => PowerType.Buff;
@@ -53,9 +52,6 @@ public class SeraphChantPower : ChantPower, IRemovablePower
     /// </summary>
     protected async Task OnRemoved()
     {
-        if (_triggered)
-            return;
-        _triggered = true;
 
         var ctx = new ThrowingPlayerChoiceContext();
         if (ctx == null || Owner == null)

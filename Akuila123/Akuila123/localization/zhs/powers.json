@@ -44,8 +44,8 @@
   "AKUILA123_POWER_CUTTING_GOD_POWER.smartDescription": "回合开始时，将一张月影指环加入手牌。",
 
   "AKUILA123_POWER_ICEBOX_POWER.title": "冰箱伴侣",
-  "AKUILA123_POWER_ICEBOX_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：获得Energy:energyIcons()点能量。",
-  "AKUILA123_POWER_ICEBOX_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。获得Energy:energyIcons()点能量。",
+  "AKUILA123_POWER_ICEBOX_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：获得{Energy:energyIcons()}点能量。",
+  "AKUILA123_POWER_ICEBOX_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。获得{Energy:energyIcons()}点能量。",
 
   "AKUILA123_POWER_SINGING_POWER.title": "放恋于歌",
   "AKUILA123_POWER_SINGING_POWER.description": "回合开始时，额外抽{Amount}张牌。",
@@ -53,5 +53,78 @@
 
   "AKUILA123_POWER_RH_POWER.title": "RH",
   "AKUILA123_POWER_RH_POWER.description": "回合开始时，失去[red]3点生命[/red]，获得{Energy:energyIcons()}点能量。",
-  "AKUILA123_POWER_RH_POWER.smartDescription": "回合开始时，失去[red]3点生命[/red]，获得{Energy:energyIcons()}点能量。"
+  "AKUILA123_POWER_RH_POWER.smartDescription": "回合开始时，失去[red]3点生命[/red]，获得{Energy:energyIcons()}点能量。",
+
+  "AKUILA123_POWER_YOKA_POWER.title": "心之所在",
+  "AKUILA123_POWER_YOKA_POWER.description": "打出[gold]能力牌[/gold]时，获得{Amount}点[gold]格挡[/gold]。",
+  "AKUILA123_POWER_YOKA_POWER.smartDescription": "打出[gold]能力牌[/gold]时，获得[blue]{Amount}[/blue]点[gold]格挡[/gold]。",
+
+  "AKUILA123_POWER_SAKURA_POWER.title": "结缘樱树下",
+  "AKUILA123_POWER_SAKURA_POWER.description": "回合开始时，选择[blue]{Amount}[/blue]张本场战斗中打出过的[gold]能力牌[/gold]，将其复制加入[gold]手牌[/gold]。",
+  "AKUILA123_POWER_SAKURA_POWER.smartDescription": "回合开始时，选择[blue]{Amount}[/blue]张本场战斗中打出过的[gold]能力牌[/gold]，将其复制加入[gold]手牌[/gold]。",
+  "AKUILA123_POWER_SAKURA_POWER.selectionScreenPrompt": "选择能力牌。",
+
+  "AKUILA123_POWER_WHEEL_OF_FORTUNE_POWER.title": "命运之轮",
+  "AKUILA123_POWER_WHEEL_OF_FORTUNE_POWER.description": "[gold]吟唱{Amount}[/gold]：\n随机发动一个效果。",
+  "AKUILA123_POWER_WHEEL_OF_FORTUNE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。随机发动一个效果。",
+
+  "AKUILA123_POWER_TEMPLE_POWER.title": "救赎的圣典",
+  "AKUILA123_POWER_TEMPLE_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n获得[blue]10[/blue]点格挡，对所有敌人造成[blue]10[/blue]点伤害，将一张救赎的圣殿加入[gold]手牌[/gold]。",
+  "AKUILA123_POWER_TEMPLE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。获得[blue]10[/blue]点格挡，对所有敌人造成[blue]10[/blue]点伤害，将一张救赎的圣殿加入[gold]手牌[/gold]。",
+
+  "AKUILA123_POWER_RECOVERY_POWER.title": "自我修复",
+  "AKUILA123_POWER_RECOVERY_POWER.description": "战斗胜利时回复[green]{Amount}点[/green]生命。",
+  "AKUILA123_POWER_RECOVERY_POWER.smartDescription": "战斗胜利时回复[green]{Amount}点[/green]生命。",
+
+  "AKUILA123_POWER_STRENGTH_CHANT_POWER.title": "思念的《力量》",
+  "AKUILA123_POWER_STRENGTH_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：\n所有敌人获得[blue]1[/blue]层[gold]虚弱[/gold]，失去[blue]1[/blue]点[gold]力量[/gold]。",
+  "AKUILA123_POWER_STRENGTH_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。所有敌人获得[blue]1[/blue]层[gold]虚弱[/gold]，失去[blue]1[/blue]点[gold]力量[/gold]。",
+
+  "AKUILA123_POWER_PRAY_POWER.title": "祈心永祝",
+  "AKUILA123_POWER_PRAY_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n获得[blue]{Count}[/blue]层[gold]无实体[/gold]。",
+  "AKUILA123_POWER_PRAY_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。获得[blue]{Count}[/blue]层[gold]无实体[/gold]。",
+
+  "AKUILA123_POWER_GLUTTONY_CURTAIN_POWER.title": "万食",
+  "AKUILA123_POWER_GLUTTONY_CURTAIN_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n将一张万食加入[gold]手牌[/gold]。",
+  "AKUILA123_POWER_GLUTTONY_CURTAIN_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。将一张万食加入[gold]手牌[/gold]。",
+
+  "AKUILA123_POWER_CHURCH_POWER.title": "祥和的教会",
+  "AKUILA123_POWER_CHURCH_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n抽{Cards}张牌。",
+  "AKUILA123_POWER_CHURCH_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。抽[blue]{Cards}[/blue]张牌。",
+
+  "AKUILA123_POWER_LARGE_CURTAIN_POWER.title": "恶意扩大",
+  "AKUILA123_POWER_LARGE_CURTAIN_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n将一张忧虑缩小加入[gold]手牌[/gold]。",
+  "AKUILA123_POWER_LARGE_CURTAIN_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。将一张忧虑缩小加入[gold]手牌[/gold]。",
+
+  "AKUILA123_POWER_SHRINK_CURTAIN_POWER.title": "忧虑缩小",
+  "AKUILA123_POWER_SHRINK_CURTAIN_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：\n将一张恶意扩大加入[gold]手牌[/gold]。",
+  "AKUILA123_POWER_SHRINK_CURTAIN_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。将一张恶意扩大加入[gold]手牌[/gold]。",
+
+  "AKUILA123_POWER_MANIPULATE_POWER.title": "操量",
+  "AKUILA123_POWER_MANIPULATE_POWER.description": "[gold]吟唱{Amount}[/gold]：\n牌组中所有[gold]攻击牌[/gold]造成的伤害+{BuffAmount}，\n[gold]技能牌[/gold]获得的格挡+{BuffAmount}。",
+  "AKUILA123_POWER_MANIPULATE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。所有[gold]攻击牌[/gold]伤害+{BuffAmount}，所有[gold]技能牌[/gold]格挡+{BuffAmount}。",
+
+  "AKUILA123_POWER_DIVINE_COMEDY_CHANT_POWER.title": "神曲",
+  "AKUILA123_POWER_DIVINE_COMEDY_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：\n打出一张神曲。",
+  "AKUILA123_POWER_DIVINE_COMEDY_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。打出一张神曲。",
+
+  "AKUILA123_POWER_BLACK_SWAN_POWER.title": "奥吉莉亚",
+  "AKUILA123_POWER_BLACK_SWAN_POWER.description": "每当[gold]谢幕曲[/gold]能力被移除时，获得一层相同的[gold]谢幕曲[/gold]。",
+  "AKUILA123_POWER_BLACK_SWAN_POWER.smartDescription": "每当[gold]谢幕曲[/gold]能力被移除时，获得一层相同的[gold]谢幕曲[/gold]。",
+
+  "AKUILA123_POWER_WIND_POWER.title": "幻化成风",
+  "AKUILA123_POWER_WIND_POWER.description": "每回合限一次，打出和上一张名称相同的牌时，随机获得一张本场战斗打出过的[gold]能力牌[/gold]的复制，并赋予其[gold]虚无[/gold]。",
+  "AKUILA123_POWER_WIND_POWER.smartDescription": "每回合限一次，打出与上一张同名的牌时，获得一张本场战斗打出过的随机[gold]能力牌[/gold]的复制（[gold]虚无[/gold]）。",
+
+  "AKUILA123_POWER_ICE_DRINK_POWER.title": "彩虹冰饮",
+  "AKUILA123_POWER_ICE_DRINK_POWER.description": "回合结束时恢复所有被彩虹冰饮移除的[gold]Buff[/gold]。",
+  "AKUILA123_POWER_ICE_DRINK_POWER.smartDescription": "回合结束时恢复所有被移除的[gold]Buff[/gold]。",
+
+  "AKUILA123_POWER_ARTICLE_POWER.title": "纹章的潮音",
+  "AKUILA123_POWER_ARTICLE_POWER.description": "你的[gold]吟唱[/gold]能力在回合结束时也会触发一次。",
+  "AKUILA123_POWER_ARTICLE_POWER.smartDescription": "你的[gold]吟唱[/gold]能力在回合结束时也会触发一次。",
+
+  "AKUILA123_POWER_MIRAGE_POWER.title": "镜花水月",
+  "AKUILA123_POWER_MIRAGE_POWER.description": "[gold]吟唱{Amount}[/gold]：\n获得[blue]1[/blue]层[gold]缓冲[/gold]。",
+  "AKUILA123_POWER_MIRAGE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。获得[blue]1[/blue]层[gold]缓冲[/gold]。"
 }

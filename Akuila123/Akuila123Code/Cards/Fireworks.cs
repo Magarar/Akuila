@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Akuila123.Akuila123Code.CardPools;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.Cards;
@@ -45,7 +46,8 @@ public class Fireworks : ModCardTemplate
             foreach (var power in curtainPowers)
             {
                 if (power is ModPowerTemplate modPower)
-                    modPower.RemoveInternal();
+                    await PowerCmd.Remove(modPower);
+
             }
         }
         else
@@ -53,7 +55,8 @@ public class Fireworks : ModCardTemplate
             // 基础：随机移除一个
             var target = Rng.Chaotic.NextItem(curtainPowers);
             if (target is ModPowerTemplate modPower)
-                modPower.RemoveInternal();
+                await PowerCmd.Remove(modPower);
+
         }
     }
 

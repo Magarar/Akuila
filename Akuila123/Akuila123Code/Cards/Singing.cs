@@ -49,7 +49,7 @@ public class Singing : ModCardTemplate, IAccelerateCard
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        if (IsAccelerateMode)
+        if (IsAccelerateMode&&!cardPlay.IsAutoPlay)
         {
             // 激奏模式：立即抽牌
             var drawNow = (int)DynamicVars["AccelDraw"].BaseValue;

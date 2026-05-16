@@ -54,7 +54,7 @@ public class DomainCollapse : ModCardTemplate
         if (firstBuff != null)
         {
             if (firstBuff is ModPowerTemplate modPower)
-                modPower.RemoveInternal();
+                await PowerCmd.Remove(modPower);
             else
                 firstBuff.SetAmount(0);
         }

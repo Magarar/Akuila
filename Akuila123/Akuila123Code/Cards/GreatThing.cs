@@ -51,7 +51,7 @@ public class GreatThing : ModCardTemplate
         {
             if (firstBuff is ModPowerTemplate modPower)
             {
-                modPower.RemoveInternal();
+                await PowerCmd.Remove(modPower);
             }
             else
             {

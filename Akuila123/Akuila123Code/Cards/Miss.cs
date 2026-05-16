@@ -53,7 +53,7 @@ public class Miss : ModCardTemplate
             // 回退为置零 Amount（对于 Counter 类能力会自然失效）
             if (firstBuff is PowerModel modPower)
             {
-                modPower.RemoveInternal();
+                await PowerCmd.Remove(modPower);
             }
             else
             {

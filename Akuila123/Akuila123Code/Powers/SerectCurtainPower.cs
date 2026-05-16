@@ -21,7 +21,6 @@ namespace Akuila123.Akuila123Code.Powers;
 [RegisterPower]
 public class SerectCurtainPower : ModPowerTemplate, IRemovablePower
 {
-    private bool _triggered;
 
     public override PowerType Type => PowerType.Buff;
 
@@ -52,9 +51,6 @@ public class SerectCurtainPower : ModPowerTemplate, IRemovablePower
     /// </summary>
     protected async Task OnRemoved()
     {
-        if (_triggered)
-            return;
-        _triggered = true;
         
 
         var ctx = new ThrowingPlayerChoiceContext();

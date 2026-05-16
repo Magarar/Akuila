@@ -33,7 +33,7 @@ public class MilitaryStrategy : ModCardTemplate
     
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DynamicVar("BuffIncrement", 2m),
+        new DynamicVar("BuffIncrement", 3m),
     ];
 
     public override CardAssetProfile AssetProfile => new(

@@ -96,7 +96,6 @@
     </ItemGroup>
     <ItemGroup>
         <Folder Include="Akuila123Code\CardKeywords\" />
-        <Folder Include="Akuila123Code\Cards\" />
         <Folder Include="Akuila123Code\CardPools\" />
         <Folder Include="Akuila123Code\Characters\" />
         <Folder Include="Akuila123Code\Epochs\" />

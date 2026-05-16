@@ -21,8 +21,6 @@ namespace Akuila123.Akuila123Code.Powers;
 [RegisterPower]
 public class IceboxPower : ChantPower, IRemovablePower
 {
-    private bool _triggered;
-
     public override PowerType Type => PowerType.Buff;
 
     public override PowerStackType StackType => PowerStackType.Counter;
@@ -46,10 +44,6 @@ public class IceboxPower : ChantPower, IRemovablePower
 
     protected async Task OnRemoved()
     {
-        if (_triggered)
-            return;
-        _triggered = true;
-
         if (Owner == null)
             return;
 

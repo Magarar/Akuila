@@ -5,6 +5,7 @@ using Akuila123.Akuila123Code.Powers;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Models.Cards;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
@@ -28,6 +29,9 @@ public class CuttingGod : ModCardTemplate
         PortraitPath: $"res://Akuila123/images/card_portraits/{GetType().Name}.png"
     );
 
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [HoverTipFactory.FromCard<Ring>()];
+
+    
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         _ = await PowerCmd.Apply<CuttingGodPower>(

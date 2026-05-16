@@ -20,7 +20,6 @@ namespace Akuila123.Akuila123Code.Powers;
 [RegisterPower]
 public class SummerNightChantPower : ChantPower, IRemovablePower
 {
-    private bool _triggered;
     private bool _upgraded;
 
     public override PowerType Type => PowerType.Buff;
@@ -49,9 +48,7 @@ public class SummerNightChantPower : ChantPower, IRemovablePower
     /// </summary>
     protected async Task OnRemoved()
     {
-        if (_triggered)
-            return;
-        _triggered = true;
+
 
         if (Owner == null)
             return;

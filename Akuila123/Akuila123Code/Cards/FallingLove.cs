@@ -54,7 +54,7 @@ public class FallingLove : ModCardTemplate, ICrystallizeCard
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        if (IsCrystallizeMode)
+        if (IsCrystallizeMode&&!cardPlay.IsAutoPlay)
         {
             // 结晶模式：施加吟唱能力
             var count = (int)DynamicVars["ChantCount"].BaseValue;

@@ -53,5 +53,81 @@
 
   "AKUILA123_POWER_RH_POWER.title": "RH",
   "AKUILA123_POWER_RH_POWER.description": "At the start of your turn, lose [red]3 HP[/red]. Gain {Energy} [gold]Energy[/gold].",
-  "AKUILA123_POWER_RH_POWER.smartDescription": "At the start of your turn, lose [red]3 HP[/red]. Gain {Energy} [gold]Energy[/gold]."
+  "AKUILA123_POWER_RH_POWER.smartDescription": "At the start of your turn, lose [red]3 HP[/red]. Gain {Energy} [gold]Energy[/gold].",
+
+  "AKUILA123_POWER_THUNDER_POWER.title": "Thunder",
+  "AKUILA123_POWER_THUNDER_POWER.description": "This turn, whenever you trigger a Chant, deal 9 damage to ALL enemies.",
+  "AKUILA123_POWER_THUNDER_POWER.smartDescription": "This turn, whenever you trigger a Chant, deal [blue]9[/blue] damage to ALL enemies.",
+
+  "AKUILA123_POWER_YOKA_POWER.title": "Yoka",
+  "AKUILA123_POWER_YOKA_POWER.description": "Whenever you play a [gold]Power[/gold] card, gain {Amount} [gold]Block[/gold].",
+  "AKUILA123_POWER_YOKA_POWER.smartDescription": "Whenever you play a [gold]Power[/gold] card, gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+
+  "AKUILA123_POWER_SAKURA_POWER.title": "Sakura",
+  "AKUILA123_POWER_SAKURA_POWER.description": "At the start of your turn, choose a [gold]Power[/gold] card played this combat. Add a copy to your [gold]Hand[/gold].",
+  "AKUILA123_POWER_SAKURA_POWER.smartDescription": "At the start of your turn, choose a [gold]Power[/gold] card played this combat. Add a copy to your [gold]Hand[/gold].",
+
+  "AKUILA123_POWER_WHEEL_OF_FORTUNE_POWER.title": "Wheel Of Fortune",
+  "AKUILA123_POWER_WHEEL_OF_FORTUNE_POWER.description": "[gold]Chant {Amount}[/gold]:\nRandomly trigger one of 4 effects.",
+  "AKUILA123_POWER_WHEEL_OF_FORTUNE_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Randomly trigger one of 4 effects.",
+
+  "AKUILA123_POWER_TEMPLE_POWER.title": "Temple",
+  "AKUILA123_POWER_TEMPLE_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nGain 10 Block. Deal 10 damage to ALL enemies. Add a Temple to your [gold]Hand[/gold].",
+  "AKUILA123_POWER_TEMPLE_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Gain [blue]10[/blue] Block. Deal [blue]10[/blue] damage to ALL enemies. Add a Temple to your [gold]Hand[/gold].",
+
+  "AKUILA123_POWER_RECOVERY_POWER.title": "Recovery",
+  "AKUILA123_POWER_RECOVERY_POWER.description": "At the end of combat, heal [green]{Amount} HP[/green].",
+  "AKUILA123_POWER_RECOVERY_POWER.smartDescription": "At the end of combat, heal [green]{Amount} HP[/green].",
+
+  "AKUILA123_POWER_STRENGTH_CHANT_POWER.title": "Strength",
+  "AKUILA123_POWER_STRENGTH_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]:\nALL enemies gain [blue]1[/blue] [gold]Weak[/gold] and lose [blue]1[/blue] [gold]Strength[/gold].",
+  "AKUILA123_POWER_STRENGTH_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. ALL enemies gain [blue]1[/blue] [gold]Weak[/gold] and lose [blue]1[/blue] [gold]Strength[/gold].",
+
+  "AKUILA123_POWER_PRAY_POWER.title": "Pray",
+  "AKUILA123_POWER_PRAY_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nGain [blue]1[/blue] [gold]Intangible[/gold].",
+  "AKUILA123_POWER_PRAY_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Gain [blue]1[/blue] [gold]Intangible[/gold].",
+
+  "AKUILA123_POWER_GLUTTONY_CURTAIN_POWER.title": "Gluttony",
+  "AKUILA123_POWER_GLUTTONY_CURTAIN_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nAdd a Gluttony to your [gold]Hand[/gold].",
+  "AKUILA123_POWER_GLUTTONY_CURTAIN_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Add a Gluttony to your [gold]Hand[/gold].",
+
+  "AKUILA123_POWER_CHURCH_POWER.title": "Church",
+  "AKUILA123_POWER_CHURCH_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nDraw {Cards} cards.",
+  "AKUILA123_POWER_CHURCH_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Draw [blue]{Cards}[/blue] cards.",
+
+  "AKUILA123_POWER_LARGE_CURTAIN_POWER.title": "Malice Expansion",
+  "AKUILA123_POWER_LARGE_CURTAIN_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nAdd a Worry Shrink{IfUpgraded:show:+} to your [gold]Hand[/gold].",
+  "AKUILA123_POWER_LARGE_CURTAIN_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Add a Worry Shrink{IfUpgraded:show:+} to your [gold]Hand[/gold].",
+
+  "AKUILA123_POWER_WORRY_SHRINK_CURTAIN_POWER.title": "Worry Shrink",
+  "AKUILA123_POWER_WORRY_SHRINK_CURTAIN_POWER.description": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]:\nAdd a Malice Expansion{IfUpgraded:show:+} to your [gold]Hand[/gold].",
+  "AKUILA123_POWER_WORRY_SHRINK_CURTAIN_POWER.smartDescription": "[gold]Chant {Amount}[/gold] — [gold]Curtain Call[/gold]. Add a Malice Expansion{IfUpgraded:show:+} to your [gold]Hand[/gold].",
+
+  "AKUILA123_POWER_MANIPULATE_POWER.title": "Manipulate",
+  "AKUILA123_POWER_MANIPULATE_POWER.description": "[gold]Chant {Amount}[/gold]:\nAll [gold]Attack[/gold] cards in your deck deal {BuffAmount} more damage.\nAll [gold]Skill[/gold] cards gain {BuffAmount} more Block.",
+  "AKUILA123_POWER_MANIPULATE_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. All [gold]Attack[/gold] cards deal {BuffAmount} more damage. All [gold]Skill[/gold] cards gain {BuffAmount} more Block.",
+
+  "AKUILA123_POWER_DIVINE_COMEDY_CHANT_POWER.title": "Divine Comedy",
+  "AKUILA123_POWER_DIVINE_COMEDY_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]:\nPlay a Divine Comedy.",
+  "AKUILA123_POWER_DIVINE_COMEDY_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Play a Divine Comedy.",
+
+  "AKUILA123_POWER_BLACK_SWAN_POWER.title": "Black Swan",
+  "AKUILA123_POWER_BLACK_SWAN_POWER.description": "Whenever a [gold]Curtain Call[/gold] ability is removed, gain a copy of it.",
+  "AKUILA123_POWER_BLACK_SWAN_POWER.smartDescription": "Whenever a [gold]Curtain Call[/gold] ability is removed, gain a copy of it.",
+
+  "AKUILA123_POWER_WIND_POWER.title": "Wind",
+  "AKUILA123_POWER_WIND_POWER.description": "Once per turn, whenever you play a card with the same name as the previous card you played, gain a copy of a random [gold]Power[/gold] card played this combat. It gains [gold]Ethereal[/gold].",
+  "AKUILA123_POWER_WIND_POWER.smartDescription": "Once per turn, playing a card matching the previous card's name grants a copy of a random [gold]Power[/gold] card from this combat with [gold]Ethereal[/gold].",
+
+  "AKUILA123_POWER_ICE_DRINK_POWER.title": "Ice Drink",
+  "AKUILA123_POWER_ICE_DRINK_POWER.description": "At the end of your turn, regain all [gold]Buffs[/gold] removed by Ice Drink.",
+  "AKUILA123_POWER_ICE_DRINK_POWER.smartDescription": "At the end of your turn, regain all removed [gold]Buffs[/gold].",
+
+  "AKUILA123_POWER_ARTICLE_POWER.title": "Article",
+  "AKUILA123_POWER_ARTICLE_POWER.description": "Your [gold]Chant[/gold] abilities also trigger once at the end of your turn.",
+  "AKUILA123_POWER_ARTICLE_POWER.smartDescription": "Your [gold]Chant[/gold] abilities also trigger once at the end of your turn.",
+
+  "AKUILA123_POWER_MIRAGE_POWER.title": "Mirage",
+  "AKUILA123_POWER_MIRAGE_POWER.description": "[gold]Chant {Amount}[/gold]:\nGain [blue]1[/blue] [gold]Buffer[/gold].",
+  "AKUILA123_POWER_MIRAGE_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Gain [blue]1[/blue] [gold]Buffer[/gold]."
 }

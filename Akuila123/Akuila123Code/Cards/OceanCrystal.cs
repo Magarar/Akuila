@@ -62,7 +62,7 @@ public class OceanCrystal : ModCardTemplate, IAccelerateCard
             await CardCmd.Exhaust(choiceContext, ecard);
 
         // 2. 激奏模式：只消耗，不做后续
-        if (IsAccelerateMode)
+        if (IsAccelerateMode&&!cardPlay.IsAutoPlay)
         {
             IsAccelerateMode = false;
             return;

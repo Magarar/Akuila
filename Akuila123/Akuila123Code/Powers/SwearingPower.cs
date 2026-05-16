@@ -19,7 +19,6 @@ namespace Akuila123.Akuila123Code.Powers;
 [RegisterPower]
 public class SwearingPower : ModPowerTemplate, IRemovablePower
 {
-    private bool _triggered;
     private decimal _blockAmount = 16m;
 
     public override PowerType Type => PowerType.Buff;
@@ -43,9 +42,6 @@ public class SwearingPower : ModPowerTemplate, IRemovablePower
 
     protected async Task OnRemoved()
     {
-        if (_triggered)
-            return;
-        _triggered = true;
 
         PlayerChoiceContext ctx = new ThrowingPlayerChoiceContext();
         if (ctx == null || Owner == null)

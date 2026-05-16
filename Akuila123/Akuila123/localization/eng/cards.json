@@ -110,5 +110,124 @@
   "AKUILA123_CARD_BRUSH.description": "[gold]Exhaust[/gold].\nPlay all [gold]Power[/gold] cards played this combat.",
 
   "AKUILA123_CARD_RH.title": "RH",
-  "AKUILA123_CARD_RH.description": "At the start of your turn, lose [red]3 HP[/red].\nGain {Energy} [gold]Energy[/gold]."
+  "AKUILA123_CARD_RH.description": "At the start of your turn, lose [red]3 HP[/red].\nGain {Energy} [gold]Energy[/gold].",
+
+  "AKUILA123_CARD_THUNDER.title": "Thunder",
+  "AKUILA123_CARD_THUNDER.description": "This turn, whenever you trigger a [gold]Chant[/gold], deal {ThunderDamage:diff()} damage to ALL enemies.",
+
+  "AKUILA123_CARD_THEORETICAL.title": "M Theory String",
+  "AKUILA123_CARD_THEORETICAL.description": "Deal {Damage:diff()} damage.\nDeals {PowerBonus} additional damage for each [gold]Power[/gold] card played this combat.",
+
+  "AKUILA123_CARD_WISH.title": "Wish",
+  "AKUILA123_CARD_WISH.description": "[gold]Exhaust[/gold].\nDouble all your [gold]Chant[/gold] counts.",
+
+  "AKUILA123_CARD_YOKA.title": "Yoka",
+  "AKUILA123_CARD_YOKA.description": "Whenever you play a [gold]Power[/gold] card, gain {BlockAmount} [gold]Block[/gold].",
+
+  "AKUILA123_CARD_MISTLETOE.title": "Mistletoe",
+  "AKUILA123_CARD_MISTLETOE.description": "Exhaust all cards in your [gold]Hand[/gold]. For each card exhausted, add a Rashomon Gate to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_SUPER_IRON_WAVE.title": "Super Iron Wave",
+  "AKUILA123_CARD_SUPER_IRON_WAVE.description": "Deal {Damage:diff()} damage [blue]X[/blue] times. Gain {Block:diff()} Block [blue]X[/blue] times.",
+
+  "AKUILA123_CARD_SAINT.title": "Saint",
+  "AKUILA123_CARD_SAINT.description": "Gain {Block:diff()} Block.\nAll cards in your [gold]Hand[/gold] gain {BuffAmount} [gold]Damage[/gold] and {BuffAmount} [gold]Block[/gold].\nIncrease all [gold]Chant[/gold] counts by {BuffAmount}.",
+
+  "AKUILA123_CARD_LUMINOUS_CUP.title": "Luminous Cup",
+  "AKUILA123_CARD_LUMINOUS_CUP.description": "Deal {Damage:diff()} damage.\nChoose a [gold]Power[/gold] card from your [gold]Hand[/gold]. Play it.",
+  "AKUILA123_CARD_LUMINOUS_CUP.selectionScreenPrompt": "Choose a Power card to play.",
+
+  "AKUILA123_CARD_DEAD_SOUL.title": "Dead Soul",
+  "AKUILA123_CARD_DEAD_SOUL.description": "Gain {Block:diff()} Block.\nWhenever you play a [gold]Power[/gold] card, reduce this card's cost by [blue]1[/blue] this turn.",
+
+  "AKUILA123_CARD_DREAMLANDS.title": "Dreamlands",
+  "AKUILA123_CARD_DREAMLANDS.description": "[gold]Exhaust[/gold].\nRemove all your [gold]Buffs[/gold]. For each buff removed, gain {BuffAmount} [gold]Strength[/gold] and {BuffAmount} [gold]Dexterity[/gold].",
+
+  "AKUILA123_CARD_SAKURA.title": "Sakura",
+  "AKUILA123_CARD_SAKURA.description": "At the start of your turn, choose a [gold]Power[/gold] card played this combat. Add a copy to your [gold]Hand[/gold].\n{IfUpgraded:show:[gold]Innate[/gold].|}",
+
+  "AKUILA123_CARD_RULING.title": "Ruling",
+  "AKUILA123_CARD_RULING.description": "Choose a [gold]Power[/gold] card from your [gold]Hand[/gold]. Play it [blue]X{IfUpgraded:show:+1}[/blue] times.",
+  "AKUILA123_CARD_RULING.selectionScreenPrompt": "Choose a Power card to play.",
+
+  "AKUILA123_CARD_REST.title": "Rest",
+  "AKUILA123_CARD_REST.description": "Transform all [gold]Power[/gold] cards in your [gold]Hand[/gold] into [gold]Fuel{IfUpgraded:show:+}[/gold].",
+
+  "AKUILA123_CARD_WHEEL_OF_FORTUNE.title": "Wheel Of Fortune",
+  "AKUILA123_CARD_WHEEL_OF_FORTUNE.description": "[gold]Chant {ChantCount}[/gold]:\nRandomly trigger one of the following:\n[blue]•[/blue] Heal [green]4 HP[/green]\n[blue]•[/blue] Gain [blue]13[/blue] [gold]Block[/gold]\n[blue]•[/blue] Gain [blue]3[/blue] [gold]Strength[/gold]\n[blue]•[/blue] Gain [blue]30[/blue] [gold]Gold[/gold]",
+
+  "AKUILA123_CARD_TEMPLE.title": "Temple",
+  "AKUILA123_CARD_TEMPLE.description": "[gold]Chant {ChantCount}[/gold] — [gold]Curtain Call[/gold]:\nGain {Block:diff()} Block. Deal {CurtainDamage} damage to ALL enemies. Add a Temple to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_TEMPLE_TOKEN.title": "Temple",
+  "AKUILA123_CARD_TEMPLE_TOKEN.description": "Gain [blue]5[/blue] Block.",
+
+  "AKUILA123_CARD_GREAT_BOOK.title": "Great Book",
+  "AKUILA123_CARD_GREAT_BOOK.description": "Copy a random [gold]Buff[/gold].",
+
+  "AKUILA123_CARD_HEAVENLY_BOOK_AWARD.title": "Heavenly Book Award",
+  "AKUILA123_CARD_HEAVENLY_BOOK_AWARD.description": "Add a random [gold]Power[/gold] from your [gold]Draw Pile[/gold], a random [gold]Skill[/gold] from your [gold]Discard Pile[/gold], and a random [gold]Attack[/gold] from your [gold]Exhaust Pile[/gold] to your [gold]Hand[/gold].\n[gold]Accelerate[/gold] [blue]0[/blue]: Draw a card.",
+
+  "AKUILA123_CARD_GREAT_HATE.title": "Great Hate",
+  "AKUILA123_CARD_GREAT_HATE.description": "Remove a random [gold]Curtain Call[/gold] ability. Gain it [blue]3[/blue] times.",
+
+  "AKUILA123_CARD_ORIGINAL_WORK.title": "Original Work",
+  "AKUILA123_CARD_ORIGINAL_WORK.description": "Deal {Damage:diff()} damage. Hit an additional time for each unique [gold]Buff[/gold].",
+
+  "AKUILA123_CARD_RECOVERY.title": "Recovery",
+  "AKUILA123_CARD_RECOVERY.description": "At the end of combat, heal [green]{HealAmount} HP[/green].",
+
+  "AKUILA123_CARD_STRENGTH.title": "Strength",
+  "AKUILA123_CARD_STRENGTH.description": "ALL enemies gain [blue]2[/blue] [gold]Weak[/gold] and lose [blue]2[/blue] [gold]Strength[/gold].\n[gold]Chant {ChantCount}[/gold]: ALL enemies gain [blue]1[/blue] [gold]Weak[/gold] and lose [blue]1[/blue] [gold]Strength[/gold].\n[gold]Accelerate[/gold] [blue]0[/blue]: ALL enemies gain [blue]1[/blue] [gold]Weak[/gold].",
+
+  "AKUILA123_CARD_PRAY.title": "Pray",
+  "AKUILA123_CARD_PRAY.description": "[gold]Chant {ChantCount}[/gold] — [gold]Curtain Call[/gold]:\nGain [blue]1[/blue] [gold]Intangible[/gold].",
+
+  "AKUILA123_CARD_GLUTTONY.title": "Gluttony",
+  "AKUILA123_CARD_GLUTTONY.description": "Deal {Damage:diff()} damage.\n[gold]Chant 1[/gold] — [gold]Curtain Call[/gold]: Add a Gluttony to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_CHURCH.title": "Church",
+  "AKUILA123_CARD_CHURCH.description": "[gold]Chant {ChantCount}[/gold] — [gold]Curtain Call[/gold]:\nDraw {Cards} cards.",
+
+  "AKUILA123_CARD_LARGE.title": "Malice Expansion",
+  "AKUILA123_CARD_LARGE.description": "ALL enemies gain [blue]{VulnCount}[/blue] [gold]Vulnerable[/gold]. Deal {Damage:diff()} damage to ALL enemies.\n[gold]Curtain Call[/gold]: Add a Worry Shrink{IfUpgraded:show:+} to your [gold]Hand[/gold].\nExhaust.",
+
+  "AKUILA123_CARD_WORRY_SHRINK.title": "Worry Shrink",
+  "AKUILA123_CARD_WORRY_SHRINK.description": "ALL enemies gain [blue]{WeakCount}[/blue] [gold]Weak[/gold]. Gain {Block:val()} Block.\n[gold]Curtain Call[/gold]: Add a Malice Expansion{IfUpgraded:show:+} to your [gold]Hand[/gold].\nExhaust.",
+
+  "AKUILA123_CARD_STAR.title": "Star",
+  "AKUILA123_CARD_STAR.description": "Deal {Damage:diff()} damage.\nIf you have played 3 or more [gold]Power[/gold] cards this combat, draw 1 card.",
+
+  "AKUILA123_CARD_MANIPULATE.title": "Manipulate",
+  "AKUILA123_CARD_MANIPULATE.description": "[gold]Chant {ChantCount}[/gold]:\nAll [gold]Attack[/gold] cards in your deck deal {BuffAmount} more damage.\nAll [gold]Skill[/gold] cards gain {BuffAmount} more Block.",
+
+  "AKUILA123_CARD_DIVINE_COMEDY.title": "Divine Comedy",
+  "AKUILA123_CARD_DIVINE_COMEDY.description": "Deal {Damage:diff()} damage.\n[gold]Crystallize {CrystallizeCost}[/gold]: [gold]Chant {ChantCount}[/gold]: Play a Divine Comedy.",
+
+  "AKUILA123_CARD_ABYSS_OF_BOOK.title": "Book Abyss",
+  "AKUILA123_CARD_ABYSS_OF_BOOK.description": "If you have at least 1 [gold]Buff[/gold], remove 1 random [gold]Buff[/gold].\nDeal {Damage:diff()} damage to ALL enemies.\nReturn this card to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_BLACK_SWAN.title": "Black Swan",
+  "AKUILA123_CARD_BLACK_SWAN.description": "Whenever a [gold]Curtain Call[/gold] ability is removed, gain a copy of it.",
+
+  "AKUILA123_CARD_SUMMER.title": "Summer",
+  "AKUILA123_CARD_SUMMER.description": "Deal {Damage:diff()} damage.\nWhenever you play a [gold]Power[/gold] card, return this from your [gold]Discard Pile[/gold] to your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_WIND.title": "Wind",
+  "AKUILA123_CARD_WIND.description": "Once per turn, whenever you play a card with the same name as the previous card you played, gain a copy of a random [gold]Power[/gold] card played this combat. It gains [gold]Ethereal[/gold].\n{IfUpgraded:show:[gold]Innate[/gold].|}",
+
+  "AKUILA123_CARD_CALAMITY.title": "Calamity",
+  "AKUILA123_CARD_CALAMITY.description": "[gold]Exhaust[/gold].\nAdd [blue]3[/blue] random [gold]Power[/gold] cards from your [gold]Draw Pile[/gold] to your [gold]Hand[/gold]. They cost [blue]0[/blue] this turn.\n{IfUpgraded:show:[gold]Innate[/gold].|}",
+
+  "AKUILA123_CARD_ICE_DRINK.title": "Ice Drink",
+  "AKUILA123_CARD_ICE_DRINK.description": "Remove all your [gold]Buffs[/gold].\nAt the end of your turn, regain them.\n[gold]Exhaust[/gold].\n{IfUpgraded:show:Remove [gold]Exhaust[/gold].|}",
+
+  "AKUILA123_CARD_ARTICLE.title": "Article",
+  "AKUILA123_CARD_ARTICLE.description": "Your [gold]Chant[/gold] abilities also trigger once at the end of your turn.\n{IfUpgraded:show:[gold]Innate[/gold].|}",
+
+  "AKUILA123_CARD_MIRAGE.title": "Mirage",
+  "AKUILA123_CARD_MIRAGE.description": "[gold]Chant {ChantCount:diff()}[/gold]:\nGain [blue]1[/blue] [gold]Buffer[/gold].",
+
+  "AKUILA123_CARD_GARDEN.title": "Garden",
+  "AKUILA123_CARD_GARDEN.description": "Remove all [gold]Vulnerable[/gold] and [gold]Weak[/gold].\nDraw {DrawCount:diff()} cards.\nGain {EnergyGain:energyIcons()}."
 }
