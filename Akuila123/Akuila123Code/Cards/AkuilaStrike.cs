@@ -42,11 +42,19 @@ public class AkuilaStrike : ModCardTemplate
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target, nameof(cardPlay.Target));
 
-        _ = await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .FromCard(this)
-            .Targeting(cardPlay.Target)
-            .WithHitFx("vfx/vfx_attack_blunt", tmpSfx: "blunt_attack.mp3")
-            .Execute(choiceContext);
+        try
+        {
+            _ = await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+                .FromCard(this)
+                .Targeting(cardPlay.Target)
+                .WithHitFx("vfx/vfx_attack_blunt", tmpSfx: "blunt_attack.mp3")
+                .Execute(choiceContext);
+        }
+        catch (ObjectDisposedException)
+        {
+            // BaseLib 动画补丁在某些怪物身上会访问已释放的 AnimationPlayer
+            // 捕获此异常避免影响出牌流程
+        }
     }
 
     protected override void OnUpgrade()

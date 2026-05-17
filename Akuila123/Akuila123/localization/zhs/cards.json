@@ -85,7 +85,7 @@
   "AKUILA123_CARD_BLUES.description": "发动所有[gold]吟唱[/gold]能力一次。",
 
   "AKUILA123_CARD_FIREWORKS.title": "盛大花火",
-  "AKUILA123_CARD_FIREWORKS.description": "随机移除{IfUpgraded:show:所有|一种}[gold]谢幕曲[/gold]能力。。",
+  "AKUILA123_CARD_FIREWORKS.description": "移除{IfUpgraded:show:所有|一种}[gold]谢幕曲[/gold]能力。",
 
   "AKUILA123_CARD_RING.title": "月影指环",
   "AKUILA123_CARD_RING.description": "[gold]吟唱1[/gold]：\n对所有敌人造成{ChantDamage:diff()}点伤害。",
@@ -116,7 +116,7 @@
   "AKUILA123_CARD_THUNDER.description": "本回合触发[gold]吟唱[/gold]时，每触发一次对所有敌人造成{ThunderDamage:diff()}点伤害。",
 
   "AKUILA123_CARD_THEORETICAL.title": "M理论弦",
-  "AKUILA123_CARD_THEORETICAL.description": "造成{Damage:diff()}点伤害。\n本场战斗每打出过一张[gold]能力牌[/gold]，伤害增加{PowerBonus}。",
+  "AKUILA123_CARD_THEORETICAL.description": "造成{CalculatedDamage:diff()}点伤害。\n本场战斗每打出过一张[gold]能力牌[/gold]，伤害增加{ExtraDamage:diff()}。",
 
   "AKUILA123_CARD_WISH.title": "希露的小小心愿",
   "AKUILA123_CARD_WISH.description": "翻倍你所有的[gold]吟唱[/gold]计数。",

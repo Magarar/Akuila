@@ -1,3 +1,4 @@
+using Akuila123.Akuila123Code.Epochs;
 using Godot;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
@@ -30,7 +31,14 @@ namespace Akuila123.Akuila123Code.Characters;
 /// 自定义卡牌边框材质（可选）:
 ///   scenes/materials/card_frame_akuila.tres （参考原版 card_frame_blue 等创建）
 /// </summary>
+
 [RegisterCharacter]
+[UnlockEpochAfterRunAs(typeof(AkuilaEpochs.AkuilaCardEpoch))]
+[UnlockEpochAfterWinAs(typeof(AkuilaEpochs.AkuilaVictoryEpoch))]
+[UnlockEpochAfterEliteVictories(typeof(AkuilaEpochs.AkuilaEliteEpoch))]
+[UnlockEpochAfterBossVictories(typeof(AkuilaEpochs.AkuilaBossEpoch))]
+[UnlockEpochAfterAscensionOneWin(typeof(AkuilaEpochs.AkuilaAscensionOneEpoch))]
+[RevealAscensionAfterEpoch(typeof(AkuilaEpochs.AkuilaVictoryEpoch))]
 public class AkuilaCharacter : ModCharacterTemplate<
     CardPools.AkuilaCardPool,
     CardPools.AkuilaRelicPool,

@@ -59,5 +59,7 @@ public class IceDrinkPower : ModPowerTemplate
         }
 
         _pendingBuffs.Clear();
+        
+        await PowerCmd.Remove(this);
     }
 }

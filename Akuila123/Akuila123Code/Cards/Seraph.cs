@@ -9,6 +9,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Cards;
+using MegaCrit.Sts2.Core.Random;
 using MegaCrit.Sts2.Core.ValueProps;
 using PersonalMod.Debu999PersonalModCode.Extensions;
 using PersonalMod.Debu999PersonalModCode.Powers;
@@ -55,7 +56,7 @@ public class Seraph : ModCardTemplate, ICrystallizeCard
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        if (IsCrystallizeMode && !cardPlay.IsAutoPlay)
+        if (IsCrystallizeMode&&!cardPlay.IsAutoPlay)
         {
             // 结晶模式：施加吟唱+谢幕曲能力
             var count = (int)DynamicVars["ChantCount"].BaseValue;
@@ -74,11 +75,20 @@ public class Seraph : ModCardTemplate, ICrystallizeCard
         else
         {
             // 正常模式：造成伤害
-            ArgumentNullException.ThrowIfNull(cardPlay.Target, nameof(cardPlay.Target));
+            var target = cardPlay.Target;
+            if (target == null)
+            {
+                var aliveEnemies = CombatState?.Enemies?.Where(e => e.IsAlive).ToList();
+                if (aliveEnemies != null && aliveEnemies.Count > 0)
+                    target = Rng.Chaotic.NextItem(aliveEnemies);
+            }
+
+            if (target == null)
+                return;
 
             _ = await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
                 .FromCard(this)
-                .Targeting(cardPlay.Target)
+                .Targeting(target)
                 .WithHitFx("vfx/vfx_attack_blunt", tmpSfx: "blunt_attack.mp3")
                 .Execute(choiceContext);
         }

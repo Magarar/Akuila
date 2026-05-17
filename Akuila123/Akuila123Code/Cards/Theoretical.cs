@@ -4,9 +4,12 @@ using System.Threading.Tasks;
 using Akuila123.Akuila123Code.CardPools;
 using Akuila123.Akuila123Code.Extensions;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
 using STS2RitsuLib.Interop.AutoRegistration;
@@ -33,29 +36,21 @@ public class Theoretical : ModCardTemplate
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerScaledDamageVar(6m, ValueProp.Move),
-        new DynamicVar("PowerBonus", 4m),
+        new CalculationBaseVar(6M),
+        (DynamicVar) new ExtraDamageVar(4M),
+         new CalculatedDamageVar(ValueProp.Move).WithMultiplier((Func<CardModel, Creature, Decimal>) ((card, _) => (Decimal) PowerTracker.GetPlayedPowerCount())),
     ];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target, nameof(cardPlay.Target));
 
-        var baseDamage = DynamicVars.Damage.BaseValue;
-        var powerBonus = DynamicVars["PowerBonus"].BaseValue;
-        var powerCount = PowerTracker.GetPlayedPowerCount();
+        AttackCommand attackCommand = await DamageCmd.Attack(DynamicVars.CalculatedDamage).FromCard((CardModel) this).Targeting(cardPlay.Target).WithHitFx("vfx/vfx_attack_slash", tmpSfx: "blunt_attack.mp3").Execute(choiceContext);
 
-        var totalDamage = baseDamage + (powerCount * powerBonus);
-
-        _ = await DamageCmd.Attack(totalDamage)
-            .FromCard(this)
-            .Targeting(cardPlay.Target)
-            .WithHitFx("vfx/vfx_attack_blunt", tmpSfx: "blunt_attack.mp3")
-            .Execute(choiceContext);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars["PowerBonus"].UpgradeValueBy(1); // 4 → 5
+        DynamicVars.ExtraDamage.UpgradeValueBy(1);
     }
 }

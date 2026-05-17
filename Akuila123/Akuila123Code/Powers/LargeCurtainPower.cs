@@ -60,7 +60,6 @@ public class LargeCurtainPower : ModPowerTemplate, IRemovablePower
             token.UpgradeInternal();
             token.FinalizeUpgradeInternal();
         }
-        token.SetToFreeThisCombat();
 
         await CardPileCmd.AddGeneratedCardToCombat(token, PileType.Hand, player);
     }

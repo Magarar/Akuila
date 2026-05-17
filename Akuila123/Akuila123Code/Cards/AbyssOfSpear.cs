@@ -41,7 +41,7 @@ public class AbyssOfSpear : ModCardTemplate
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         // 1. 获取所有能力（Buff + Debuff）
-        var powers = Owner.Creature.Powers.ToList();
+        var powers = Owner.Creature.Powers.Where(p => p.Type == PowerType.Buff).ToList();
         if (powers.Count == 0)
             return;
 
@@ -86,7 +86,8 @@ public class AbyssOfSpear : ModCardTemplate
                 aliveEnemies,
                 perPowerDamage,
                 ValueProp.Unpowered,
-                Owner.Creature
+                Owner.Creature,
+                this
             );
         }
 

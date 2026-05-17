@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
+using PersonalMod.Debu999PersonalModCode.Extensions;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 
@@ -35,8 +36,6 @@ public class Ruling : ModCardTemplate
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         var xValue = this.ResolveEnergyXValue();
-        if (xValue <= 0)
-            return;
 
         var playCount = xValue + (IsUpgraded ? 1 : 0);
 
@@ -47,7 +46,7 @@ public class Ruling : ModCardTemplate
         var prefs = new CardSelectorPrefs(SelectionScreenPrompt, 1);
         var selected = (await CardSelectCmd.FromHand(
             choiceContext, Owner, prefs,
-            (Func<CardModel, bool>)(card => card.Type == CardType.Power),
+            (Func<CardModel, bool>)(card => card.Type == CardType.Power || card is ICrystallizeCard {IsCrystallizeMode:true}),
             (AbstractModel)this
         )).ToList();
 

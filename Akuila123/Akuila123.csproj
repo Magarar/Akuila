@@ -1,4 +1,4 @@
-<Project Sdk="Godot.NET.Sdk/4.5.1">
+﻿<Project Sdk="Godot.NET.Sdk/4.5.1">
     <PropertyGroup>
         <!-- 如果你安装了10.0并遇到问题，改下这里 -->
         <TargetFramework>net9.0</TargetFramework>
@@ -99,7 +99,6 @@
         <Folder Include="Akuila123Code\CardKeywords\" />
         <Folder Include="Akuila123Code\CardPools\" />
         <Folder Include="Akuila123Code\Characters\" />
-        <Folder Include="Akuila123Code\Epochs\" />
         <Folder Include="Akuila123Code\Extensions\" />
         <Folder Include="Akuila123Code\Powers\" />
         <Folder Include="Akuila123Code\Relics\" />
