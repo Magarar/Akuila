@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://ca8hqkyx764de"]
 
-[ext_resource type="Texture2D" uid="uid://cjsyfhoeq8gll" path="res://Res/bg.jpg" id="1_yq0en"]
+[ext_resource type="Texture2D" uid="uid://cc7o0infppdqs" path="res://Res/bg.jpg" id="1_yq0en"]
 
 [node name="TestBg" type="Control"]
 layout_mode = 3

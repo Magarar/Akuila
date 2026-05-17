@@ -23,7 +23,7 @@ namespace Akuila123.Akuila123Code.Cards;
 public class Manipulate : ModCardTemplate
 {
     public Manipulate()
-        : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+        : base(3, CardType.Power, CardRarity.Uncommon, TargetType.Self)
     {
     }
 

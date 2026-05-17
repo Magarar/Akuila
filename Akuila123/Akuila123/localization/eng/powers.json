@@ -129,5 +129,53 @@
 
   "AKUILA123_POWER_MIRAGE_POWER.title": "Mirage",
   "AKUILA123_POWER_MIRAGE_POWER.description": "[gold]Chant {Amount}[/gold]:\nGain [blue]1[/blue] [gold]Buffer[/gold].",
-  "AKUILA123_POWER_MIRAGE_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Gain [blue]1[/blue] [gold]Buffer[/gold]."
+  "AKUILA123_POWER_MIRAGE_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Gain [blue]1[/blue] [gold]Buffer[/gold].",
+
+  "AKUILA123_POWER_DIMENSIONAL_INTERFERENCE_POWER.title": "Dimensional Interference",
+  "AKUILA123_POWER_DIMENSIONAL_INTERFERENCE_POWER.description": "[gold]Chant {Amount}[/gold]. [gold]Curtain Call[/gold]: Upgrade a random card in your [gold]Deck[/gold].",
+  "AKUILA123_POWER_DIMENSIONAL_INTERFERENCE_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. [gold]Curtain Call[/gold]: Upgrade a random card in your [gold]Deck[/gold].",
+
+  "AKUILA123_POWER_ELLIPSE_POWER.title": "Ellipse",
+  "AKUILA123_POWER_ELLIPSE_POWER.description": "Your [gold]Curtain Call[/gold] abilities trigger once at the start of your turn.",
+  "AKUILA123_POWER_ELLIPSE_POWER.smartDescription": "Your [gold]Curtain Call[/gold] abilities trigger once at the start of your turn.",
+
+  "AKUILA123_POWER_DIVA_POWER.title": "Diva",
+  "AKUILA123_POWER_DIVA_POWER.description": "[gold]Chant {Amount}[/gold]: Retain your [gold]Hand[/gold].",
+  "AKUILA123_POWER_DIVA_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Retain your [gold]Hand[/gold].",
+
+  "AKUILA123_POWER_DIVA_RETAIN_POWER.title": "Diva Retain",
+  "AKUILA123_POWER_DIVA_RETAIN_POWER.description": "Retain your [gold]Hand[/gold] this turn.",
+  "AKUILA123_POWER_DIVA_RETAIN_POWER.smartDescription": "Retain your [gold]Hand[/gold] this turn.",
+
+  "AKUILA123_POWER_WATER_POWER.title": "Water",
+  "AKUILA123_POWER_WATER_POWER.description": "Your [gold]Power[/gold] cards cost [blue]1[/blue] less.",
+  "AKUILA123_POWER_WATER_POWER.smartDescription": "Your [gold]Power[/gold] cards cost [blue]1[/blue] less.",
+
+  "AKUILA123_POWER_REVELATION_POWER.title": "Revelation",
+  "AKUILA123_POWER_REVELATION_POWER.description": "When this [gold]Chant[/gold] completes, permanently gain Max Energy.",
+  "AKUILA123_POWER_REVELATION_POWER.smartDescription": "Gain Max Energy on Chant end.",
+
+  "AKUILA123_POWER_ABYSS_OF_EYE_POWER.title": "Abyss of Eye",
+  "AKUILA123_POWER_ABYSS_OF_EYE_POWER.description": "Whenever you play a [gold]Power[/gold] card, add a copy to your [gold]Discard Pile[/gold].",
+  "AKUILA123_POWER_ABYSS_OF_EYE_POWER.smartDescription": "Playing a [gold]Power[/gold] card copies it to your [gold]Discard Pile[/gold].",
+
+  "AKUILA123_POWER_ARMOR_CHANT_POWER.title": "Armor",
+  "AKUILA123_POWER_ARMOR_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]: Gain [gold]Plated Armor[/gold].",
+  "AKUILA123_POWER_ARMOR_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Gain [gold]Plated Armor[/gold].",
+
+  "AKUILA123_POWER_ABYSS_OF_KNIFE_POWER.title": "Abyss of Knife",
+  "AKUILA123_POWER_ABYSS_OF_KNIFE_POWER.description": "[gold]Chant {Amount}[/gold]: Deal unblockable damage to ALL enemies.",
+  "AKUILA123_POWER_ABYSS_OF_KNIFE_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deal unblockable damage to ALL enemies.",
+
+  "AKUILA123_POWER_BLADE_AWARD_CHANT_POWER.title": "Blade Award",
+  "AKUILA123_POWER_BLADE_AWARD_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]: Deal damage to a random enemy and permanently upgrade this card.",
+  "AKUILA123_POWER_BLADE_AWARD_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deal damage to a random enemy and permanently upgrade this card.",
+
+  "AKUILA123_POWER_CRYSTAL_AWARD_CHANT_POWER.title": "Crystal Award",
+  "AKUILA123_POWER_CRYSTAL_AWARD_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]:\nGain a copy of the last card you played last turn.",
+  "AKUILA123_POWER_CRYSTAL_AWARD_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Gain a copy of the last card you played last turn.",
+
+  "AKUILA123_POWER_BAN_CHANT_POWER.title": "Universal Decree",
+  "AKUILA123_POWER_BAN_CHANT_POWER.description": "[gold]Chant {Amount}[/gold]:\nDeal {Damage} damage to ALL enemies.\nALL enemies gain [gold]Weak[/gold] and [gold]Vulnerable[/gold].",
+  "AKUILA123_POWER_BAN_CHANT_POWER.smartDescription": "[gold]Chant {Amount}[/gold]. Deal [blue]{Damage}[/blue] damage to ALL enemies and apply [gold]Weak[/gold]/[gold]Vulnerable[/gold]."
 }

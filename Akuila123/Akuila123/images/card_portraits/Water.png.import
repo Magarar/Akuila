@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bw7bxoe1l0evo"
-path="res://.godot/imported/Mirage.png-14648e58699be89c7cbbf251cf9546a3.ctex"
+uid="uid://dmg3bhhmrkhdg"
+path="res://.godot/imported/Water.png-d0d71834c41df6fa565e0f9a221c78a7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Akuila123/images/powers/Mirage.png"
-dest_files=["res://.godot/imported/Mirage.png-14648e58699be89c7cbbf251cf9546a3.ctex"]
+source_file="res://Akuila123/images/card_portraits/Water.png"
+dest_files=["res://.godot/imported/Water.png-d0d71834c41df6fa565e0f9a221c78a7.ctex"]
 
 [params]
 

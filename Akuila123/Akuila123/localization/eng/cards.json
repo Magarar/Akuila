@@ -229,5 +229,73 @@
   "AKUILA123_CARD_MIRAGE.description": "[gold]Chant {ChantCount:diff()}[/gold]:\nGain [blue]1[/blue] [gold]Buffer[/gold].",
 
   "AKUILA123_CARD_GARDEN.title": "Garden",
-  "AKUILA123_CARD_GARDEN.description": "Remove all [gold]Vulnerable[/gold] and [gold]Weak[/gold].\nDraw {DrawCount:diff()} cards.\nGain {EnergyGain:energyIcons()}."
+  "AKUILA123_CARD_GARDEN.description": "Remove all [gold]Vulnerable[/gold] and [gold]Weak[/gold].\nDraw {DrawCount:diff()} cards.\nGain {EnergyGain:energyIcons()}.",
+
+  "AKUILA123_CARD_DIMENSIONAL_INTERFERENCE.title": "Dimensional Interference",
+  "AKUILA123_CARD_DIMENSIONAL_INTERFERENCE.description": "[gold]Chant {ChantCount:diff()}[/gold]. [gold]Curtain Call[/gold]: Upgrade a random card in your [gold]Deck[/gold].\n[gold]Accelerate[/gold] [blue]1[/blue]: Upgrade a card in your [gold]Hand[/gold].",
+  "AKUILA123_CARD_DIMENSIONAL_INTERFERENCE.upgradeSelectionPrompt": "Choose a card to upgrade.",
+
+  "AKUILA123_CARD_ELLIPSE.title": "Ellipse",
+  "AKUILA123_CARD_ELLIPSE.description": "Your [gold]Curtain Call[/gold] abilities trigger once at the start of your turn.\n{IfUpgraded:show:Remove [gold]Ethereal[/gold].|}",
+
+  "AKUILA123_CARD_ELECTRON.title": "Electron",
+  "AKUILA123_CARD_ELECTRON.description": "Deal {Damage:diff()} damage [blue]{HitCount} times[/blue].\n[gold]Accelerate[/gold] [blue]0[/blue]: Deal {AccelDamage:val()} damage [blue]{HitCount} times[/blue].",
+
+  "AKUILA123_CARD_DIVA.title": "Diva",
+  "AKUILA123_CARD_DIVA.description": "Gain {Block:diff()} Block.\n[gold]Chant {ChantCount:diff()}[/gold]: Retain your [gold]Hand[/gold].",
+
+  "AKUILA123_CARD_WATER.title": "Water",
+  "AKUILA123_CARD_WATER.description": "Your [gold]Power[/gold] cards cost [blue]1[/blue] less.\n{IfUpgraded:show:[gold]Innate[/gold].|}",
+
+  "AKUILA123_CARD_ABYSS_OF_AXE.title": "Abyss of Axe",
+  "AKUILA123_CARD_ABYSS_OF_AXE.description": "Choose 1 of 3 random{IfUpgraded:show: [gold]Upgraded[/gold]} [gold]Power[/gold] cards from another character to add into your [gold]Hand[/gold]. It's free to play this turn. [gold]Exhaust[/gold].",
+  "AKUILA123_CARD_ABYSS_OF_AXE.selectionScreenPrompt": "Choose a Power card to add to your Hand.",
+
+  "AKUILA123_CARD_BLADE_MASTER.title": "Blade Master",
+  "AKUILA123_CARD_BLADE_MASTER.description": "Deal {Damage:diff()} damage.\nFill your [gold]Hand[/gold] with [gold]Rashomon Gate[/gold].",
+
+  "AKUILA123_CARD_ABYSS_OF_CRYSTAL.title": "Abyss of Crystal",
+  "AKUILA123_CARD_ABYSS_OF_CRYSTAL.description": "[gold]Exhaust[/gold] all your [gold]Power[/gold] cards. For each one, deal {DamagePerExhaust:val()} damage.",
+
+  "AKUILA123_CARD_REVELATION.title": "Revelation",
+  "AKUILA123_CARD_REVELATION.description": "[gold]Chant {ChantCount:diff()}[/gold].\n[gold]Curtain Call[/gold]: Permanently gain {EnergyAmount:val()} [gold]Max Energy[/gold].",
+
+  "AKUILA123_CARD_ABYSS_OF_EYE.title": "Abyss of Eye",
+  "AKUILA123_CARD_ABYSS_OF_EYE.description": "Whenever you play a [gold]Power[/gold] card, add a copy to your [gold]Discard Pile[/gold].\n{IfUpgraded:show:[gold]Innate[/gold].|}",
+
+  "AKUILA123_CARD_ARMOR.title": "Armor",
+  "AKUILA123_CARD_ARMOR.description": "[gold]Chant {ChantCount:diff()}[/gold]: Gain {PlatingAmount:val()} [gold]Plated Armor[/gold].\n[gold]Accelerate[/gold] [blue]{AccelCost}[/blue]: Gain {AccelArmor:val()} [gold]Plated Armor[/gold].",
+
+  "AKUILA123_CARD_ABYSS_OF_SPEAR.title": "Abyss of Spear",
+  "AKUILA123_CARD_ABYSS_OF_SPEAR.description": "Remove all your [gold]Powers[/gold]. For each one removed, deal {DamagePerPower:val()} damage to ALL enemies.",
+
+  "AKUILA123_CARD_ABYSS_OF_BLADE.title": "Abyss of Blade",
+  "AKUILA123_CARD_ABYSS_OF_BLADE.description": "Trigger all remaining counts of your [gold]Chant[/gold] powers. [gold]Exhaust[/gold].\n{IfUpgraded:show:[blue]1[/blue] [gold]Energy[/gold].|}",
+
+  "AKUILA123_CARD_ABYSS_OF_KNIFE.title": "Abyss of Knife",
+  "AKUILA123_CARD_ABYSS_OF_KNIFE.description": "[gold]Chant {ChantCount:diff()}[/gold]: Deal {ChantDamage:val()} unblockable damage to ALL enemies.\nWhen this triggers, gain another [gold]Chant[/gold] {ChantCount:val()}.",
+
+  "AKUILA123_CARD_BLADE_AWARD.title": "Blade Award",
+  "AKUILA123_CARD_BLADE_AWARD.description": "[gold]Chant {ChantCount:diff()}[/gold]: Deal {ChantDamage:val()} unblockable damage to a random enemy.\nPermanently increase this card's damage by {BuffAmount:val()} for the rest of the run.",
+
+  "AKUILA123_CARD_SPEAR_AWARD.title": "Spear Award",
+  "AKUILA123_CARD_SPEAR_AWARD.description": "Deal {Damage:diff()} damage to ALL enemies.\nRemove your rightmost [gold]Power[/gold].",
+
+  "AKUILA123_CARD_KNIFE_AWARD.title": "Knife Award",
+  "AKUILA123_CARD_KNIFE_AWARD.description": "Draw 6 cards.\nWhenever you play a card, reduce this card's cost by [blue]1[/blue] for the entire combat.\n{IfUpgraded:show:[gold]Retain[/gold].|}",
+
+  "AKUILA123_CARD_AXE_AWARD.title": "Axe Award",
+  "AKUILA123_CARD_AXE_AWARD.description": "All generated cards this combat are [gold]Upgraded[/gold].\n{IfUpgraded:show:[blue]0[/blue] [gold]Energy[/gold].|}",
+
+  "AKUILA123_CARD_CRYSTAL_AWARD.title": "Crystal Award",
+  "AKUILA123_CARD_CRYSTAL_AWARD.description": "Gain a copy of the last card you played last turn.\n[gold]Crystallize[/gold] [blue]1[/blue]: [gold]Chant 1[/gold] — Gain a copy of the last card you played last turn.\n{IfUpgraded:show:It costs [blue]0[/blue] this turn.|}",
+
+  "AKUILA123_CARD_EYES_AWARD.title": "Eyes Award",
+  "AKUILA123_CARD_EYES_AWARD.description": "[gold]Exhaust[/gold].\nIncrease all [gold]Chant[/gold] counts by {BuffIncrement}.\nTrigger all [gold]Chant[/gold] abilities once.",
+
+  "AKUILA123_CARD_BAN.title": "Universal Decree",
+  "AKUILA123_CARD_BAN.description": "[gold]Chant {ChantCount}[/gold]:\nDeal {ChantDamage} damage to ALL enemies.\nALL enemies gain [blue]{DebuffAmount}[/blue] [gold]Weak[/gold] and [blue]{DebuffAmount}[/blue] [gold]Vulnerable[/gold].\n[gold]Debilitate[/gold] — ALL enemies' [gold]Weak[/gold] and [gold]Vulnerable[/gold] efficiency is doubled.",
+
+  "AKUILA123_CARD_RIKO.title": "Riko",
+  "AKUILA123_CARD_RIKO.description": "Deal {Damage:diff()} damage.\nWhenever a [gold]Power[/gold]'s amount changes, add this card to your [gold]Hand[/gold]."
 }

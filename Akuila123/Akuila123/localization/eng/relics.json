@@ -1,5 +1,9 @@
 {
   "AKUILA123_RELIC_AKUILA_STARTER_RELIC.title": "Echoing Prism",
   "AKUILA123_RELIC_AKUILA_STARTER_RELIC.description": "At the start of each combat, put a random [gold]Power[/gold] from your [gold]Draw Pile[/gold] into your [gold]Hand[/gold].",
-  "AKUILA123_RELIC_AKUILA_STARTER_RELIC.flavor": "A fragment of frozen starlight, humming with latent power."
+  "AKUILA123_RELIC_AKUILA_STARTER_RELIC.flavor": "A fragment of frozen starlight, humming with latent power.",
+
+  "AKUILA123_RELIC_FANTASY_AQUARIUS.title": "Fantasy Aquarius",
+  "AKUILA123_RELIC_FANTASY_AQUARIUS.description": "At the start of your turn, add a random [gold]Power[/gold] card played this combat to your [gold]Hand[/gold]. It costs [blue]0[/blue] this turn.",
+  "AKUILA123_RELIC_FANTASY_AQUARIUS.flavor": "The Aquarius of dreams, pouring starlight into reality."
 }

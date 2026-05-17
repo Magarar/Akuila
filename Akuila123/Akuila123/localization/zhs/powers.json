@@ -126,5 +126,53 @@
 
   "AKUILA123_POWER_MIRAGE_POWER.title": "镜花水月",
   "AKUILA123_POWER_MIRAGE_POWER.description": "[gold]吟唱{Amount}[/gold]：\n获得[blue]1[/blue]层[gold]缓冲[/gold]。",
-  "AKUILA123_POWER_MIRAGE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。获得[blue]1[/blue]层[gold]缓冲[/gold]。"
+  "AKUILA123_POWER_MIRAGE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。获得[blue]1[/blue]层[gold]缓冲[/gold]。",
+
+  "AKUILA123_POWER_DIMENSIONAL_INTERFERENCE_POWER.title": "次元干涉",
+  "AKUILA123_POWER_DIMENSIONAL_INTERFERENCE_POWER.description": "[gold]吟唱{Amount}[/gold]。[gold]谢幕曲[/gold]：随机升级[gold]牌组[/gold]中的一张牌。",
+  "AKUILA123_POWER_DIMENSIONAL_INTERFERENCE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。[gold]谢幕曲[/gold]：随机升级[gold]牌组[/gold]中的一张牌。",
+
+  "AKUILA123_POWER_ELLIPSE_POWER.title": "椭圆形态",
+  "AKUILA123_POWER_ELLIPSE_POWER.description": "你的[gold]谢幕曲[/gold]能力在回合开始时发动一次。",
+  "AKUILA123_POWER_ELLIPSE_POWER.smartDescription": "你的[gold]谢幕曲[/gold]能力在回合开始时发动一次。",
+
+  "AKUILA123_POWER_DIVA_POWER.title": "Diva",
+  "AKUILA123_POWER_DIVA_POWER.description": "[gold]吟唱{Amount}[/gold]：获得[gold]保留[/gold]。",
+  "AKUILA123_POWER_DIVA_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。获得[gold]保留[/gold]。",
+
+  "AKUILA123_POWER_WATER_POWER.title": "无尽圣泉",
+  "AKUILA123_POWER_WATER_POWER.description": "你的[gold]能力牌[/gold]费用[blue]-1[/blue]。",
+  "AKUILA123_POWER_WATER_POWER.smartDescription": "你的[gold]能力牌[/gold]费用[blue]-1[/blue]。",
+
+  "AKUILA123_POWER_REVELATION_POWER.title": "龙之启示",
+  "AKUILA123_POWER_REVELATION_POWER.description": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]：回合开始时，获得{Energy:energyIcons()}。",
+  "AKUILA123_POWER_REVELATION_POWER.smartDescription": "[gold]吟唱{Amount}[/gold] — [gold]谢幕曲[/gold]。回合开始时，获得{Energy:energyIcons()}。",
+
+  "AKUILA123_POWER_ABYSS_OF_EYES_POWER.title": "天眼",
+  "AKUILA123_POWER_ABYSS_OF_EYES_POWER.description": "每当你打出一张[gold]能力牌[/gold]，将一张相同的能力牌加入[gold]弃牌堆[/gold]。",
+  "AKUILA123_POWER_ABYSS_OF_EYES_POWER.smartDescription": "打出[gold]能力牌[/gold]时复制一张到[gold]弃牌堆[/gold]。",
+
+  "AKUILA123_POWER_ARMOR_CHANT_POWER.title": "遁甲",
+  "AKUILA123_POWER_ARMOR_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：获得[blue]{PlatingAmount}[/blue][gold]覆甲[/gold]。",
+  "AKUILA123_POWER_ARMOR_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]:获得[blue]{PlatingAmount}[/blue][gold]覆甲{PlatingAmount}[/gold]。",
+
+  "AKUILA123_POWER_ABYSS_OF_KNIFE_POWER.title": "天刀",
+  "AKUILA123_POWER_ABYSS_OF_KNIFE_POWER.description": "[gold]吟唱{Amount}[/gold]：对所有敌人失去[blue]{ChantDamage}[/blue]点生命。",
+  "AKUILA123_POWER_ABYSS_OF_KNIFE_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]：对所有敌人失去[blue]{ChantDamage}[/blue]点生命。",
+
+  "AKUILA123_POWER_BLADE_AWARD_CHANT_POWER.title": "天剑",
+  "AKUILA123_POWER_BLADE_AWARD_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：对随机一名敌人造成[blue]{Damage}[/blue]点伤害。此牌造成的伤害增加[blue]{BuffAmount}[/blue]。",
+  "AKUILA123_POWER_BLADE_AWARD_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]:随机一名敌人造成[blue]{Damage}[/blue]点伤害。此牌造成的伤害增加[blue]{BuffAmount}[/blue]。",
+
+  "AKUILA123_POWER_AXE_AWARD_POWER.title": "天斧",
+  "AKUILA123_POWER_AXE_AWARD_POWER.description": "所有在战斗中临时增加的牌将被[gold]升级[/gold]",
+  "AKUILA123_POWER_AXE_AWARD_POWER.smartDescription": "所有在战斗中临时增加的牌将被[gold]升级[/gold]",
+
+  "AKUILA123_POWER_CRYSTAL_AWARD_CHANT_POWER.title": "天晶授予",
+  "AKUILA123_POWER_CRYSTAL_AWARD_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：\n获得你上回合打出的最后一张牌的复制。",
+  "AKUILA123_POWER_CRYSTAL_AWARD_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]。获得你上回合打出的最后一张牌的复制。",
+
+  "AKUILA123_POWER_BAN_CHANT_POWER.title": "全域律令",
+  "AKUILA123_POWER_BAN_CHANT_POWER.description": "[gold]吟唱{Amount}[/gold]：\n对所有敌人造成{Damage}点伤害，施加[blue]{DebuffAmount}[/blue]层[gold]虚弱[/gold]与[gold]易伤[/gold]，所有敌人的[gold]虚弱[/gold]与[gold]易伤[/gold]效率翻倍[blue]{DebuffAmount}[/blue]回合",
+  "AKUILA123_POWER_BAN_CHANT_POWER.smartDescription": "[gold]吟唱{Amount}[/gold]：\n对所有敌人造成{Damage}点伤害，施加[blue]{DebuffAmount}[/blue]层[gold]虚弱[/gold]与[gold]易伤[/gold]，所有敌人的[gold]虚弱[/gold]与[gold]易伤[/gold]效率翻倍[blue]{DebuffAmount}[/blue]回合。"
 }

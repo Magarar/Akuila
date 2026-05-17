@@ -233,5 +233,73 @@
   "AKUILA123_CARD_MIRAGE.description": "[gold]吟唱{ChantCount:diff()}[/gold]：\n获得[blue]1[/blue]层[gold]缓冲[/gold]。",
 
   "AKUILA123_CARD_GARDEN.title": "永恒花园的甘露",
-  "AKUILA123_CARD_GARDEN.description": "移除所有的[gold]易伤[/gold]和[gold]虚弱[/gold]。\n抽{Draw:diff()}张牌。\n获得{EnergyGain:energyIcons()}。"
+  "AKUILA123_CARD_GARDEN.description": "移除所有的[gold]易伤[/gold]和[gold]虚弱[/gold]。\n抽{Cards:diff()}张牌。\n获得{Energy:energyIcons()}。",
+
+  "AKUILA123_CARD_DIMENSIONAL_INTERFERENCE.title": "次元干涉",
+  "AKUILA123_CARD_DIMENSIONAL_INTERFERENCE.description": "[gold]吟唱{ChantCount:diff()}[/gold]。[gold]谢幕曲[/gold]：随机升级[gold]牌组[/gold]中的一张牌。\n[gold]激奏[/gold][blue]1[/blue]：升级[gold]手牌[/gold]中的一张牌。",
+  "AKUILA123_CARD_DIMENSIONAL_INTERFERENCE.selectionScreenPrompt": "选择一张牌来升级。",
+
+  "AKUILA123_CARD_ELLIPSE.title": "椭圆形态",
+  "AKUILA123_CARD_ELLIPSE.description": "你的[gold]谢幕曲[/gold]能力会在回合开始时发动一次。",
+
+  "AKUILA123_CARD_ELECTRON.title": "射电暴之音",
+  "AKUILA123_CARD_ELECTRON.description": "造成{Damage:diff()}点伤害。\n[gold]爆能强化4[/gold]：造成[blue]4次[/blue]{Damage:diff()}点伤害。",
+
+  "AKUILA123_CARD_DIVA.title": "Diva",
+  "AKUILA123_CARD_DIVA.description": "获得{Block:diff()}点格挡。\n[gold]吟唱{ChantCount:diff()}[/gold]：获得[gold]保留[/gold]。",
+
+  "AKUILA123_CARD_WATER.title": "无尽圣泉",
+  "AKUILA123_CARD_WATER.description": "你的[gold]能力牌[/gold]费用[blue]-1[/blue]。",
+
+  "AKUILA123_CARD_ABYSS_OF_AXE.title": "天斧深渊",
+  "AKUILA123_CARD_ABYSS_OF_AXE.description": "从3张其他角色的{IfUpgraded:show:[gold]升级过的[/gold]}随机[gold]能力牌[/gold]中选择1张加入你的[gold]手牌[/gold]。本回合可以免费打出。",
+  "AKUILA123_CARD_ABYSS_OF_AXE.selectionScreenPrompt": "选择一张能力牌加入手牌。",
+
+  "AKUILA123_CARD_BLADE_MASTER.title": "真空剑圣",
+  "AKUILA123_CARD_BLADE_MASTER.description": "造成{Damage:diff()}点伤害。\n用[gold]罗生门[/gold]{IfUpgraded:show:+}填满你的[gold]手牌[/gold]。",
+
+  "AKUILA123_CARD_ABYSS_OF_CRYSTAL.title": "天晶深渊",
+  "AKUILA123_CARD_ABYSS_OF_CRYSTAL.description": "[gold]消耗[/gold]你所有的[gold]能力牌[/gold]。每消耗一张，造成{Damage:diff()}点伤害。",
+
+  "AKUILA123_CARD_REVELATION.title": "龙之启示",
+  "AKUILA123_CARD_REVELATION.description": "[gold]吟唱{ChantCount:diff()}[/gold]。\n[gold]谢幕曲[/gold]：回合开始时，获得{Energy:energyIcons()}。",
+
+  "AKUILA123_CARD_ABYSS_OF_EYES.title": "天眼深渊",
+  "AKUILA123_CARD_ABYSS_OF_EYES.description": "每当你打出一张[gold]能力牌[/gold]，将一张相同的能力牌加入[gold]弃牌堆[/gold]。",
+
+  "AKUILA123_CARD_ARMOR.title": "遁甲天书",
+  "AKUILA123_CARD_ARMOR.description": "[gold]吟唱{ChantCount:diff()}[/gold]：获得{PlatingAmount:diff()}层[gold]覆甲[/gold]。\n[gold]激奏[/gold][blue]{AccelCost}[/blue]：获得{AccelArmor:diff()}层[gold]覆甲[/gold]。",
+
+  "AKUILA123_CARD_ABYSS_OF_SPEAR.title": "天枪深渊",
+  "AKUILA123_CARD_ABYSS_OF_SPEAR.description": "移除你所有[gold]能力[/gold]，每移除一个，对所有敌人造成{Damage:diff()}点伤害。",
+
+  "AKUILA123_CARD_ABYSS_OF_BLADE.title": "天剑深渊",
+  "AKUILA123_CARD_ABYSS_OF_BLADE.description": "触发你所有[gold]吟唱[/gold]能力的全部次数。",
+
+  "AKUILA123_CARD_ABYSS_OF_KNIFE.title": "天刀深渊",
+  "AKUILA123_CARD_ABYSS_OF_KNIFE.description": "[gold]吟唱{ChantCount:diff()}[/gold]：所有敌人失去{ChantDamage:diff()}点生命。\n发动该能力时，再次获得该能力。",
+
+  "AKUILA123_CARD_BLADE_AWARD.title": "天剑授予",
+  "AKUILA123_CARD_BLADE_AWARD.description": "[gold]吟唱{ChantCount:diff()}[/gold]：对随机一名敌人造成{ChantDamage:diff()}点伤害。\n使本卡在本局游戏中造成的伤害+{Increase:diff()}。",
+
+  "AKUILA123_CARD_SPEAR_AWARD.title": "天枪授予",
+  "AKUILA123_CARD_SPEAR_AWARD.description": "对所有敌人造成{Damage:diff()}点伤害。\n移除你右数第一个[gold]能力[/gold]。",
+
+  "AKUILA123_CARD_KNIFE_AWARD.title": "天刀授予",
+  "AKUILA123_CARD_KNIFE_AWARD.description": "抽6张牌。\n打出牌时，如果这张牌位于手牌，本卡本场战斗费用[blue]-1[/blue]。",
+
+  "AKUILA123_CARD_AXE_AWARD.title": "天斧授予",
+  "AKUILA123_CARD_AXE_AWARD.description": "所有在战斗中临时增加的牌将被[gold]升级[/gold]。",
+
+  "AKUILA123_CARD_CRYSTAL_AWARD.title": "天晶授予",
+  "AKUILA123_CARD_CRYSTAL_AWARD.description": "获得你上回合打出的最后一张牌的复制。\n[gold]结晶[/gold][blue]1[/blue]：[gold]吟唱1[/gold]: 获得你上回合打出的最后一张牌的复制。\n{IfUpgraded:show:其在本回合可以免费打出。|}",
+
+  "AKUILA123_CARD_EYES_AWARD.title": "天眼授予",
+  "AKUILA123_CARD_EYES_AWARD.description": "所有[gold]吟唱[/gold]计数+[blue]{BuffIncrement}[/blue]。\n发动所有[gold]吟唱[/gold]能力一次。",
+
+  "AKUILA123_CARD_BAN.title": "全域律令",
+  "AKUILA123_CARD_BAN.description": "[gold]吟唱{ChantCount}[/gold]：\n对所有敌人造成{ChantDamage}点伤害。\n所有敌人获得[blue]{DebuffAmount}[/blue]层[gold]虚弱[/gold]和[blue]{DebuffAmount}[/blue]层[gold]易伤[/gold],所有敌人的[gold]虚弱[/gold]与[gold]易伤[/gold]效率翻倍[blue]{DebuffAmount}[/blue]回合。",
+
+  "AKUILA123_CARD_RIKO.title": "活力之瓶",
+  "AKUILA123_CARD_RIKO.description": "造成{Damage:diff()}点伤害。\n[gold]能力[/gold]层数变化时，无论这张牌在哪，将这张牌加入[gold]手牌[/gold]。"
 }

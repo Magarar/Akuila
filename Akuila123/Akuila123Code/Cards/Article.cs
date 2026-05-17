@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.Cards;
+using PersonalMod.PersonalModCode.CardKeywords;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 
@@ -22,6 +23,9 @@ public class Article : ModCardTemplate
         : base(2, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
     }
+    
+    protected override IEnumerable<string> RegisteredKeywordIds => [MyKeywords.Chant];
+
 
     public override CardAssetProfile AssetProfile => new(
         PortraitPath: $"res://Akuila123/images/card_portraits/{GetType().Name}.png"

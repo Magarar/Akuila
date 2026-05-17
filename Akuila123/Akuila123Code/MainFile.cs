@@ -1,8 +1,10 @@
 using System.Reflection;
+using Akuila123.Akuila123Code.Cards;
 using Godot;
 using HarmonyLib;
 using Akuila123.Akuila123Code.Characters;
 using Akuila123.Akuila123Code.Extensions;
+using Akuila123.Akuila123Code.Relics;
 using MegaCrit.Sts2.Core.Modding;
 using STS2RitsuLib;
 using STS2RitsuLib.Interop;
@@ -29,5 +31,12 @@ public partial class MainFile : Node
 
         // 初始化能力牌追踪系统
         PowerTracker.Initialize();
+
+        // 初始化天晶授予追踪系统
+        CrystalAwardTracker.Initialize();
+        
+        RitsuLibFramework.RegisterArchaicToothTranscendenceMapping<IllusoryMirror,Ban>();
+        
+        RitsuLibFramework.RegisterTouchOfOrobasRefinementMapping<Aquarius, FantasyAquarius>();
     }
 }

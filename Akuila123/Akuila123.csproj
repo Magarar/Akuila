@@ -37,6 +37,7 @@
         <Content Include="Akuila123.json" />
         <Content Include="Akuila123/**" />
         <Content Include="Res\bg.jpg" />
+        <Content Include="Res\bg.png" />
         <Content Include="Res\bg.jpg.import" />
         <Content Include="Res\character.png" />
         <Content Include="Res\character.png.import" />

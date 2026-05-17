@@ -1,5 +1,9 @@
 {
   "AKUILA123_RELIC_AQUARIUS.title": "星灵守护·水瓶",
   "AKUILA123_RELIC_AQUARIUS.description": "战斗开始时，随机将抽牌堆中一张[gold]能力牌[/gold]放入[gold]手牌[/gold]。",
-  "AKUILA123_RELIC_AQUARIUS.flavor": "水瓶座。"
+  "AKUILA123_RELIC_AQUARIUS.flavor": "水瓶座。",
+
+  "AKUILA123_RELIC_FANTASY_AQUARIUS.title": "空想星灵·水瓶",
+  "AKUILA123_RELIC_FANTASY_AQUARIUS.description": "回合开始时，随机将本场战斗打出过的1张[gold]能力牌[/gold]加入[gold]手牌[/gold]。使其本回合费用变为[blue]0[/blue]。",
+  "AKUILA123_RELIC_FANTASY_AQUARIUS.flavor": "梦想中的水瓶座，将星光倾注于现实。"
 }
